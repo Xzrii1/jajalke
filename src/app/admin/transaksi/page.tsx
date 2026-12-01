@@ -261,6 +261,7 @@ export default function AdminTransaksi() {
           <div className="flex-1">
             <Input
               placeholder="Cari nama anggota atau judul buku..."
+              aria-label="Cari nama anggota atau judul buku..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />

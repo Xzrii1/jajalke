@@ -109,6 +109,7 @@ export default function SiswaBuku() {
           <div className="flex-1">
             <Input
               placeholder="Cari judul, penulis, kategori, atau ISBN..."
+              aria-label="Cari judul, penulis, kategori, atau ISBN..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />

@@ -81,16 +81,16 @@ body {
   0%, 100% { transform: translate3d(0, 0, 0); }
   50% { transform: translate3d(0, -22px, 0); }
 }
-.anim-float { animation: floaty 7s ease-in-out infinite; will-change: transform; }
-.anim-float-slow { animation: floaty 11s ease-in-out infinite; will-change: transform; }
+.anim-float { animation: floaty 7s ease-in-out; will-change: transform; }
+.anim-float-slow { animation: floaty 11s ease-in-out; will-change: transform; }
 
 @keyframes drift {
   0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.35; }
   50% { transform: translate3d(26px, -30px, 0) scale(1.15); opacity: 0.7; }
   100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.35; }
 }
-.anim-drift { animation: drift 14s ease-in-out infinite; will-change: transform, opacity; }
-.anim-drift-rev { animation: drift 18s ease-in-out infinite reverse; will-change: transform, opacity; }
+.anim-drift { animation: drift 14s ease-in-out; will-change: transform, opacity; }
+.anim-drift-rev { animation: drift 18s ease-in-out reverse; will-change: transform, opacity; }
 
 /* Orb lembut menggunakan radial-gradient (TANPA filter blur) agar hemat GPU.
    Diganti blur-3xl pada elemen yang dianimasi untuk mencegah re-blur tiap frame. */
@@ -121,20 +121,20 @@ body {
 }
 .anim-gradient-text {
   background-size: 200% auto;
-  animation: gradientMove 6s linear infinite;
+  animation: gradientMove 6s linear;
 }
 
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
-.anim-marquee { animation: marquee 32s linear infinite; }
+.anim-marquee { animation: marquee 32s linear; }
 
 @keyframes bob {
   0%, 100% { transform: translateY(0) rotate(0deg); }
   50% { transform: translateY(-8px) rotate(-2deg); }
 }
-.anim-bob { animation: bob 5s ease-in-out infinite; }
+.anim-bob { animation: bob 5s ease-in-out; }
 
 @keyframes tabPop {
   0% { transform: scale(0.82) translateY(3px); opacity: 0.4; }
@@ -167,11 +167,11 @@ body {
 --------------------------------------------------------------------------- */
 .glass-panel {
   background: rgba(255, 255, 255, 0.82);
-  -webkit-backdrop-filter: blur(18px) saturate(1.35);
-  backdrop-filter: blur(18px) saturate(1.35);
+  -webkit-backdrop-filter: blur(12px) saturate(1.2);
+  backdrop-filter: blur(12px) saturate(1.2);
   border: 1px solid rgba(255, 255, 255, 0.45);
   box-shadow:
-    0 24px 60px -18px rgba(2, 6, 23, 0.55),
+    0 16px 40px -12px rgba(2, 6, 23, 0.55),
     inset 0 1px 0 rgba(255, 255, 255, 0.6);
 }
 

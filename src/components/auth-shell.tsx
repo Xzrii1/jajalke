@@ -45,9 +45,11 @@ export function AuthShell({
               className={`absolute -inset-1 -z-10 rounded-3xl bg-gradient-to-br ${theme.logo} blur-md transition-[background-image] duration-500 ease-out`}
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+<img
               src="/icon.png"
-              alt="Logo perpustakaan"
+              alt="Logo perpustakana"
+              width="32"
+              height="32"
               className="h-full w-full rounded-2xl object-cover"
             />
           </span>

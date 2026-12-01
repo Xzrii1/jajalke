@@ -107,7 +107,7 @@ export function QrisModal({
               Scan untuk membayar (demo)
             </p>
             <p className="mt-1 text-xs text-slate-400">
-              Ini QRIS fiktif untuk keperluan demo — tidak ada pembayaran nyata.
+              Ini QRIS fiktif untuk keperluan demo, tidak ada pembayaran nyata.
             </p>
           </div>
 

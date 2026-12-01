@@ -189,7 +189,7 @@ export function ReportPanel() {
       </style></head><body>
       <button class="no-print" onclick="window.print()">Cetak / Simpan PDF</button>
       <h1>LAPORAN TRANSAKSI PERPUSTAKAAN</h1>
-      <div class="sub">Periode: ${reportTitleRange(d.dari, d.sampai)} — dicetak ${formatTanggal(todayISO())}</div>
+      <div class="sub">Periode: ${reportTitleRange(d.dari, d.sampai)}, dicetak ${formatTanggal(todayISO())}</div>
       <div class="meta">
         <span>Total: <b>${d.total}</b></span>
         <span>Dipinjam: <b>${d.totalDipinjam}</b></span>

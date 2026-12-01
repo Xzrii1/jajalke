@@ -99,7 +99,7 @@ export default function SiswaDashboard() {
             <li>Buka menu <b className="font-semibold text-slate-800">Cari Buku</b> dan cari buku yang kamu mau.</li>
             <li>Masukkan lama pinjam (jumlah hari, maks. 30) lalu klik <b className="font-semibold text-slate-800">Ajukan</b>.</li>
             <li>Permintaanmu berstatus <b className="font-semibold text-amber-600">Menunggu Persetujuan</b> sampai disetujui petugas/admin.</li>
-            <li>Setelah disetujui, kembalikan melalui menu <b className="font-semibold text-slate-800">Peminjaman Saya</b> — klik <b className="font-semibold text-slate-800">Ajukan Kembali</b>.</li>
+            <li>Setelah disetujui, kembalikan melalui menu <b className="font-semibold text-slate-800">Peminjaman Saya</b>  klik <b className="font-semibold text-slate-800">Ajukan Kembali</b>.</li>
             <li>Pengembalianmu juga butuh persetujuan petugas/admin, lalu stok buku baru dihitung kembali.</li>
           </ol>
         </Card>

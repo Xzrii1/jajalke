@@ -143,6 +143,7 @@ export default function AdminAnggota() {
       <Card>
         <Input
           placeholder="Cari nama, username, NIS, atau kelas..."
+          aria-label="Cari nama, username, NIS, atau kelas..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
         />

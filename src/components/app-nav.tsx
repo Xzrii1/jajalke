@@ -32,11 +32,13 @@ export function AppNav({
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3 sm:px-6 lg:px-8">
         <Link href={links[0]?.href ?? "/"} className="flex items-center gap-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/icon.png"
-            alt="Logo"
-            className="h-8 w-8 rounded-lg object-cover shadow-sm"
-          />
+<img
+              src="/icon.png"
+              alt="Logo"
+              width="24"
+              height="24"
+              className="h-8 w-8 rounded-lg object-cover shadow-sm"
+            />
           <span className="font-display text-base font-semibold tracking-tight text-slate-900">
             {brand}
           </span>

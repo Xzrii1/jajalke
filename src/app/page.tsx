@@ -167,7 +167,7 @@ export default async function Home() {
           style={{ animationDelay: "180ms" }}
           className="anim-rise mx-auto mt-6 max-w-xl px-2 text-pretty text-base leading-relaxed text-indigo-100/85 sm:text-lg"
         >
-          Sistem peminjaman buku perpustakaan sekolah — kelola koleksi, anggota,
+          Sistem peminjaman buku perpustakaan sekolah, kelola koleksi, anggota,
           dan transaksi peminjaman dalam satu tempat yang rapi.
         </p>
 
