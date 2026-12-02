@@ -8,13 +8,13 @@ import type {
 } from "react";
 
 const inputBase =
-  "w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 disabled:opacity-60";
+  "w-full rounded-xl border-2 border-violet-100 bg-white px-3.5 py-2.5 text-sm text-violet-950 shadow-[inset_0_2px_4px_rgba(76,29,149,0.06)] placeholder:text-violet-600 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-violet-400 disabled:opacity-60";
 
 export function Label({ children, htmlFor }: { children: ReactNode; htmlFor?: string }) {
   return (
     <label
       htmlFor={htmlFor}
-      className="mb-1 block text-sm font-medium text-slate-700"
+      className="mb-1 block text-sm font-medium text-violet-800"
     >
       {children}
     </label>
@@ -43,13 +43,13 @@ type ButtonVariant = "primary" | "secondary" | "danger" | "ghost" | "success";
 
 const variantClass: Record<ButtonVariant, string> = {
   primary:
-    "bg-indigo-600 text-white hover:bg-indigo-700 focus:ring-indigo-500 shadow-sm",
+    "clay-btn bg-violet-600 text-white hover:bg-violet-700 focus:ring-violet-500",
   secondary:
-    "border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 focus:ring-slate-400 shadow-sm",
-  danger: "bg-rose-600 text-white hover:bg-rose-700 focus:ring-rose-500 shadow-sm",
-  ghost: "text-slate-600 hover:bg-slate-100 focus:ring-slate-400",
+    "clay-btn bg-white text-violet-900 hover:bg-violet-50 focus:ring-violet-400",
+  danger: "clay-btn bg-rose-600 text-white hover:bg-rose-700 focus:ring-rose-500",
+  ghost: "text-violet-700 hover:bg-violet-50 focus:ring-violet-400",
   success:
-    "bg-emerald-600 text-white hover:bg-emerald-700 focus:ring-emerald-500 shadow-sm",
+    "clay-btn bg-emerald-600 text-white hover:bg-emerald-700 focus:ring-emerald-500",
 };
 
 export function Button({
@@ -60,7 +60,7 @@ export function Button({
   return (
     <button
       {...props}
-      className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-4 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-offset-1 ${variantClass[variant]} ${className}`}
+      className={`inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-sm font-semibold disabled:cursor-not-allowed disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-violet-50 ${variantClass[variant]} ${className}`}
     />
   );
 }
@@ -77,7 +77,7 @@ export function Card({
   return (
     <div
       style={style}
-      className={`rounded-xl border border-slate-200 bg-white p-5 shadow-sm ${className}`}
+      className={`clay rounded-2xl p-5 ${className}`}
     >
       {children}
     </div>
@@ -103,16 +103,16 @@ export function Field({
 
 const badgeStyles: Record<string, string> = {
   pending: "bg-amber-100 text-amber-800",
-  ditolak: "bg-slate-200 text-slate-600",
+  ditolak: "bg-violet-200 text-violet-700",
   "menunggu-kembali": "bg-orange-100 text-orange-800",
   dipinjam: "bg-sky-100 text-sky-800",
   dikembalikan: "bg-emerald-100 text-emerald-800",
   terlambat: "bg-rose-100 text-rose-800",
-  aktif: "bg-indigo-100 text-indigo-800",
+  aktif: "bg-violet-100 text-violet-800",
   admin: "bg-violet-100 text-violet-800",
   siswa: "bg-teal-100 text-teal-800",
   tersedia: "bg-emerald-100 text-emerald-800",
-  habis: "bg-slate-200 text-slate-700",
+  habis: "bg-violet-200 text-violet-800",
 };
 
 export function Badge({
@@ -127,7 +127,7 @@ export function Badge({
   return (
     <span
       className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold ${
-        badgeStyles[tone] ?? "bg-slate-100 text-slate-700"
+        badgeStyles[tone] ?? "bg-violet-100 text-violet-800"
       } ${className}`}
     >
       {children}
@@ -155,8 +155,8 @@ export function Alert({
 
 export function Spinner({ label = "Memuat..." }: { label?: string }) {
   return (
-    <div className="flex items-center justify-center gap-2 py-10 text-sm text-slate-500">
-      <span className="h-4 w-4 animate-spin rounded-full border-2 border-slate-300 border-t-indigo-600" />
+    <div className="flex items-center justify-center gap-2 py-10 text-sm text-violet-600">
+      <span className="h-4 w-4 animate-spin rounded-full border-2 border-violet-200 border-t-violet-600" />
       {label}
     </div>
   );
@@ -171,14 +171,14 @@ export function EmptyState({
 }) {
   return (
     <div className="flex flex-col items-center py-12 text-center">
-      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-slate-100 text-slate-500">
+      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-violet-100 text-violet-600">
         <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6}>
           <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
         </svg>
       </span>
-      <p className="mt-4 text-sm font-semibold text-slate-700">{title}</p>
+      <p className="mt-4 text-sm font-semibold text-violet-800">{title}</p>
       {description && (
-        <p className="mt-1 max-w-sm text-sm text-slate-500">{description}</p>
+        <p className="mt-1 max-w-sm text-sm text-violet-600">{description}</p>
       )}
     </div>
   );
@@ -199,18 +199,18 @@ export function Modal({
 }) {
   if (!open) return null;
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-900/60 p-0 sm:items-center sm:p-4">
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-violet-950/60 p-0 sm:items-center sm:p-4">
       <div
-        className={`max-h-[92vh] w-full overflow-y-auto rounded-t-2xl bg-white p-5 shadow-lg sm:rounded-2xl ${
+        className={`clay max-h-[92vh] w-full overflow-y-auto rounded-t-3xl p-5 sm:rounded-3xl ${
           wide ? "sm:max-w-2xl" : "sm:max-w-md"
         }`}
       >
         <div className="mb-4 flex items-center justify-between gap-4">
-          <h3 className="text-base font-semibold text-slate-900">{title}</h3>
+          <h3 className="text-base font-semibold text-violet-950">{title}</h3>
           <button
             type="button"
             onClick={onClose}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-700"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-violet-600 transition-colors hover:bg-violet-100 hover:text-violet-800"
             aria-label="Tutup"
           >
             <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
@@ -241,7 +241,7 @@ export function ConfirmDialog({
 }) {
   return (
     <Modal open={open} onClose={onClose} title={title}>
-      <div className="text-sm text-slate-600">{message}</div>
+      <div className="text-sm text-violet-700">{message}</div>
       <div className="mt-5 flex justify-end gap-2">
         <Button variant="secondary" onClick={onClose} disabled={pending}>
           Batal

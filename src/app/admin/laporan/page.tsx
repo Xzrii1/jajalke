@@ -7,10 +7,10 @@ export default function AdminLaporanPage() {
   return (
     <div className="anim-rise space-y-5">
       <div>
-        <h1 className="font-display text-2xl font-medium tracking-tight text-slate-900 sm:text-3xl">
+        <h1 className="font-display text-2xl font-medium tracking-tight text-violet-950 sm:text-3xl">
           Laporan Transaksi
         </h1>
-        <p className="mt-1 text-sm text-slate-500">
+        <p className="mt-1 text-sm text-violet-600">
           Susun laporan peminjaman dan pengembalian buku, lalu unduh sebagai Excel/PDF atau cetak.
         </p>
       </div>

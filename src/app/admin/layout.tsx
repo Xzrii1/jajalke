@@ -14,7 +14,7 @@ export default async function AdminLayout({
   const user = await requirePetugasAdmin();
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-violet-50">
       <AppNav
         brand="Perpus Sekolah"
         userLabel={user.nama_lengkap}

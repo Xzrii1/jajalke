@@ -173,8 +173,8 @@ export default function AdminBuku() {
     <div className="anim-rise space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="font-display text-2xl font-medium tracking-tight text-slate-900 sm:text-3xl">Kelola Data Buku</h1>
-          <p className="mt-1 text-sm text-slate-500">
+          <h1 className="font-display text-2xl font-medium tracking-tight text-violet-950 sm:text-3xl">Kelola Data Buku</h1>
+          <p className="mt-1 text-sm text-violet-600">
             {totalJudul} judul · {totalStok} eksemplar tersedia
           </p>
         </div>
@@ -222,7 +222,7 @@ export default function AdminBuku() {
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[820px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
+              <tr className="border-b border-violet-100 text-xs uppercase tracking-wide text-violet-600">
                 <th className="pb-2 pr-3 font-semibold">Sampul</th>
                 <th className="pb-2 pr-3 font-semibold">Judul</th>
                 <th className="pb-2 pr-3 font-semibold">Penulis</th>
@@ -234,10 +234,10 @@ export default function AdminBuku() {
                 <th className="pb-2 text-right font-semibold">Aksi</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-100">
+            <tbody className="divide-y divide-violet-100">
               {!loading &&
                 buku.map((b) => (
-                  <tr key={b.id} className="hover:bg-slate-50">
+                  <tr key={b.id} className="hover:bg-violet-50">
                     <td className="py-3 pr-3">
                       {b.cover_url ? (
                         // eslint-disable-next-line @next/next/no-img-element
@@ -247,18 +247,18 @@ export default function AdminBuku() {
                           className="h-14 w-10 rounded object-cover shadow-sm"
                         />
                       ) : (
-                        <span className="flex h-14 w-10 items-center justify-center rounded bg-slate-100 text-xs text-slate-300">
+                        <span className="flex h-14 w-10 items-center justify-center rounded bg-violet-100 text-xs text-violet-400">
                           -
                         </span>
                       )}
                     </td>
                     <td className="py-3 pr-3">
-                      <div className="font-medium text-slate-900">{b.judul}</div>
+                      <div className="font-medium text-violet-950">{b.judul}</div>
                       {b.isbn && (
-                        <div className="text-xs text-slate-500">ISBN {b.isbn}</div>
+                        <div className="text-xs text-violet-600">ISBN {b.isbn}</div>
                       )}
                     </td>
-                    <td className="py-3 pr-3 text-slate-600">{b.penulis ?? "-"}</td>
+                    <td className="py-3 pr-3 text-violet-700">{b.penulis ?? "-"}</td>
                     <td className="py-3 pr-3">
                       {b.kategori ? <Badge tone="aktif">{b.kategori}</Badge> : "-"}
                     </td>
@@ -270,7 +270,7 @@ export default function AdminBuku() {
                     <td className="py-3 pr-3">
                       <BookRating bukuId={b.id} rating={ratings[b.id]} canRate={false} />
                     </td>
-                    <td className="py-3 pr-3 text-slate-600">{b.tahun_terbit ?? "-"}</td>
+                    <td className="py-3 pr-3 text-violet-700">{b.tahun_terbit ?? "-"}</td>
                     <td className="py-3 pr-3">
                       {b.stok > 0 ? (
                         <Badge tone="tersedia">{b.stok} tersedia</Badge>
@@ -407,7 +407,7 @@ export default function AdminBuku() {
               />
             </Field>
             {form.cover_url && (
-              <div className="mt-2 flex items-center gap-3 rounded-lg bg-slate-50 p-2">
+              <div className="mt-2 flex items-center gap-3 rounded-lg bg-violet-50 p-2">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img width="64" height="64"
                   src={form.cover_url}
@@ -417,7 +417,7 @@ export default function AdminBuku() {
                     (e.currentTarget as HTMLImageElement).style.opacity = "0.3";
                   }}
                 />
-                <span className="text-xs text-slate-500">
+                <span className="text-xs text-violet-600">
                   Pratinjau sampul buku. Kosongkan jika belum ada.
                 </span>
               </div>

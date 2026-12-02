@@ -94,8 +94,8 @@ export default function SiswaBuku() {
   return (
     <div className="anim-rise space-y-5">
       <div>
-        <h1 className="font-display text-2xl font-medium tracking-tight text-slate-900 sm:text-3xl">Cari &amp; Pinjam Buku</h1>
-        <p className="mt-1 text-sm text-slate-500">
+        <h1 className="font-display text-2xl font-medium tracking-tight text-violet-950 sm:text-3xl">Cari &amp; Pinjam Buku</h1>
+        <p className="mt-1 text-sm text-violet-600">
           Temukan buku perpustakaan berdasarkan judul, penulis, kategori, atau ISBN.
         </p>
       </div>
@@ -163,10 +163,10 @@ export default function SiswaBuku() {
                     <img width="96" height="128"
                       src={b.cover_url}
                       alt={b.judul}
-                      className="h-32 w-24 rounded-xl border border-slate-200 object-cover shadow-sm"
+                      className="h-32 w-24 rounded-xl border border-violet-100 object-cover shadow-sm"
                     />
                   ) : (
-                    <span className="flex h-32 w-24 flex-col items-center justify-center gap-1.5 rounded-xl bg-slate-100 text-slate-500">
+                    <span className="flex h-32 w-24 flex-col items-center justify-center gap-1.5 rounded-xl bg-violet-100 text-violet-600">
                       <svg className="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A1.5 1.5 0 0021.75 19.5V4.5A1.5 1.5 0 0020.25 3H3.75A1.5 1.5 0 002.25 4.5v15A1.5 1.5 0 003.75 21z" />
                       </svg>
@@ -176,22 +176,22 @@ export default function SiswaBuku() {
                 </div>
                 <div className="flex min-w-0 flex-1 flex-col">
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-semibold text-slate-900">{b.judul}</h3>
+                    <h3 className="font-semibold text-violet-950">{b.judul}</h3>
                   </div>
                   {b.kategori ? <Badge tone="aktif" className="mt-1 w-fit">{b.kategori}</Badge> : null}
                   <div className="mt-1 flex flex-wrap items-center gap-1.5">
                     <Badge tone={KONDISI_TONES[b.kondisi ?? "baik"]} className="w-fit">
                       {KONDISI_LABELS[b.kondisi ?? "baik"]}
                     </Badge>
-                    <span className="text-xs text-slate-500">kondisi buku</span>
+                    <span className="text-xs text-violet-600">kondisi buku</span>
                   </div>
-                  <p className="mt-2 text-sm text-slate-500">
+                  <p className="mt-2 text-sm text-violet-600">
                     {b.penulis ?? "Tanpa penulis"}
                     {b.penerbit ? ` · ${b.penerbit}` : ""}
                     {b.tahun_terbit ? ` · ${b.tahun_terbit}` : ""}
                   </p>
                   {b.deskripsi && (
-                    <p className="mt-1 line-clamp-3 text-sm text-slate-600">{b.deskripsi}</p>
+                    <p className="mt-1 line-clamp-3 text-sm text-violet-700">{b.deskripsi}</p>
                   )}
                 </div>
               </div>
@@ -202,15 +202,15 @@ export default function SiswaBuku() {
                   onChanged={refreshRatings}
                 />
               </div>
-              {b.isbn && <p className="mt-3 text-xs text-slate-500">ISBN {b.isbn}</p>}
-              <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-3">
+              {b.isbn && <p className="mt-3 text-xs text-violet-600">ISBN {b.isbn}</p>}
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-violet-50 pt-3">
                 {b.stok > 0 ? (
                   <Badge tone="tersedia">{b.stok} tersedia</Badge>
                 ) : (
                   <Badge tone="habis">Stok habis</Badge>
                 )}
                 <div className="flex items-center gap-2">
-                  <label className="flex items-center gap-1.5 text-xs text-slate-500">
+                  <label className="flex items-center gap-1.5 text-xs text-violet-600">
                     <Input
                       type="number"
                       min={1}

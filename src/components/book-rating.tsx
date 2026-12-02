@@ -24,7 +24,7 @@ export function StarDisplay({
               ? "text-amber-400"
               : value >= i - 0.75
                 ? "text-amber-300/60"
-                : "text-slate-300"
+                : "text-violet-400"
           }`}
           viewBox="0 0 20 20"
           fill="currentColor"
@@ -89,13 +89,13 @@ export function BookRating({
   return (
     <div className="flex items-center gap-2">
       <StarDisplay value={avg} />
-      <span className="text-xs text-slate-500">
+      <span className="text-xs text-violet-600">
         {avg > 0 ? avg.toFixed(1) : "Belum"} ({count})
       </span>
       <button
         type="button"
         onClick={handleList}
-        className="text-xs font-semibold text-indigo-600 hover:underline"
+        className="text-xs font-semibold text-violet-600 hover:underline"
       >
         Lihat
       </button>
@@ -116,26 +116,26 @@ export function BookRating({
         title="Ulasan Buku"
       >
         {reviewList.length === 0 ? (
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-violet-600">
             Belum ada komentar untuk buku ini.
           </p>
         ) : (
           <ul className="space-y-3">
             {reviewList.map((r) => (
-              <li key={r.id} className="rounded-lg bg-slate-50 p-3">
+              <li key={r.id} className="rounded-lg bg-violet-50 p-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
-                    <span className="text-sm font-semibold text-slate-800">
+                    <span className="text-sm font-semibold text-violet-900">
                       {r.user?.nama_lengkap ?? "Anggota"}
                     </span>
                     <StarDisplay value={r.rating} />
                   </div>
-                  <span className="text-xs text-slate-500">
+                  <span className="text-xs text-violet-600">
                     {formatTanggal(r.created_at)}
                   </span>
                 </div>
                 {r.komentar && (
-                  <p className="mt-1.5 text-sm text-slate-600">{r.komentar}</p>
+                  <p className="mt-1.5 text-sm text-violet-700">{r.komentar}</p>
                 )}
               </li>
             ))}
@@ -154,11 +154,11 @@ export function BookRating({
         onClose={() => setOpen(false)}
         title={myRating ? "Edit Ulasan Buku" : "Beri Ulasan Buku"}
       >
-        <p className="text-xs text-slate-500">
+        <p className="text-xs text-violet-600">
           Hanya bisa untuk buku yang pernah kamu pinjam.
         </p>
         <div className="mt-3">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+          <p className="text-xs font-semibold uppercase tracking-wide text-violet-600">
             Rating bintang
           </p>
           <div className="mt-2 flex items-center gap-1.5">
@@ -172,7 +172,7 @@ export function BookRating({
               >
                 <svg
                   className={`h-8 w-8 ${
-                    stars >= i ? "text-amber-400" : "text-slate-300"
+                    stars >= i ? "text-amber-400" : "text-violet-400"
                   }`}
                   viewBox="0 0 20 20"
                   fill="currentColor"
@@ -184,7 +184,7 @@ export function BookRating({
           </div>
         </div>
         <div className="mt-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+          <p className="text-xs font-semibold uppercase tracking-wide text-violet-600">
             Komentar (opsional)
           </p>
           <Textarea
@@ -195,7 +195,7 @@ export function BookRating({
             onChange={(e) => setKomentar(e.target.value)}
             placeholder="Tulis ulasan singkat pengalaman membacamu..."
           />
-          <p className="mt-1 text-right text-xs text-slate-500">
+          <p className="mt-1 text-right text-xs text-violet-600">
             {komentar.length}/500
           </p>
         </div>

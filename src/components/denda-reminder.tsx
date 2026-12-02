@@ -50,10 +50,10 @@ export function DendaReminder() {
               <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
             </svg>
           </div>
-          <h3 className="mt-4 text-lg font-semibold text-slate-900">
+          <h3 className="mt-4 text-lg font-semibold text-violet-950">
             Kamu punya denda belum dibayar!
           </h3>
-          <p className="mt-1 text-sm text-slate-500">
+          <p className="mt-1 text-sm text-violet-600">
             Terdapat {denda.length} transaksi denda dengan total{" "}
             <b className="font-semibold text-rose-700">{formatRupiah(total)}</b>.
             Segera bayar agar akun tetap aktif.
@@ -71,10 +71,10 @@ export function DendaReminder() {
                       <img width="32" height="44"
                         src={d.cover_url}
                         alt={d.buku}
-                        className="h-11 w-8 rounded border border-slate-200 object-cover shadow-sm"
+                        className="h-11 w-8 rounded border border-violet-100 object-cover shadow-sm"
                       />
                     ) : (
-                      <span className="flex h-11 w-8 items-center justify-center rounded bg-slate-100 text-slate-300">
+                      <span className="flex h-11 w-8 items-center justify-center rounded bg-violet-100 text-violet-400">
                         <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A1.5 1.5 0 0021.75 19.5V4.5A1.5 1.5 0 0020.25 3H3.75A1.5 1.5 0 002.25 4.5v15A1.5 1.5 0 003.75 21z" />
                         </svg>
@@ -82,8 +82,8 @@ export function DendaReminder() {
                     )}
                   </div>
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-semibold text-slate-800">{d.buku}</p>
-                    <p className="text-xs text-slate-500">
+                    <p className="truncate text-sm font-semibold text-violet-900">{d.buku}</p>
+                    <p className="text-xs text-violet-600">
                       Kembali {formatTanggal(d.tanggal_kembali)} · terlambat {d.hariTelat} hari
                     </p>
                   </div>

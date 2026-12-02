@@ -242,8 +242,8 @@ export default function AdminTransaksi() {
     <div className="anim-rise space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="font-display text-2xl font-medium tracking-tight text-slate-900 sm:text-3xl">Transaksi Peminjaman</h1>
-          <p className="mt-1 text-sm text-slate-500">
+          <h1 className="font-display text-2xl font-medium tracking-tight text-violet-950 sm:text-3xl">Transaksi Peminjaman</h1>
+          <p className="mt-1 text-sm text-violet-600">
             Kelola seluruh peminjaman dan pengembalian buku.
           </p>
         </div>
@@ -281,7 +281,7 @@ export default function AdminTransaksi() {
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[860px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
+              <tr className="border-b border-violet-100 text-xs uppercase tracking-wide text-violet-600">
                 <th className="pb-2 pr-3 font-semibold">Anggota</th>
                 <th className="pb-2 pr-3 font-semibold">Buku</th>
                 <th className="pb-2 pr-3 font-semibold">Tgl Pinjam</th>
@@ -292,15 +292,15 @@ export default function AdminTransaksi() {
                 <th className="pb-2 text-right font-semibold">Aksi</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-100">
+            <tbody className="divide-y divide-violet-100">
               {!loading &&
                 transaksi.map((t) => (
-                  <tr key={t.id} className="hover:bg-slate-50">
+                  <tr key={t.id} className="hover:bg-violet-50">
                     <td className="py-3 pr-3">
-                      <div className="font-medium text-slate-900">
+                      <div className="font-medium text-violet-950">
                         {t.user?.nama_lengkap ?? "-"}
                       </div>
-                      <div className="text-xs text-slate-500">{t.user?.username}</div>
+                      <div className="text-xs text-violet-600">{t.user?.username}</div>
                     </td>
                     <td className="py-3 pr-3">
                       <div className="flex items-center gap-3">
@@ -309,25 +309,25 @@ export default function AdminTransaksi() {
                           <img width="40" height="56"
                             src={t.buku.cover_url}
                             alt={t.buku?.judul ?? "Sampul"}
-                            className="h-14 w-10 shrink-0 rounded-md border border-slate-200 object-cover shadow-sm"
+                            className="h-14 w-10 shrink-0 rounded-md border border-violet-100 object-cover shadow-sm"
                           />
                         ) : (
-                          <span className="flex h-14 w-10 shrink-0 items-center justify-center rounded-md bg-slate-100 text-slate-300">
+                          <span className="flex h-14 w-10 shrink-0 items-center justify-center rounded-md bg-violet-100 text-violet-400">
                             <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}>
                               <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A1.5 1.5 0 0021.75 19.5V4.5A1.5 1.5 0 0020.25 3H3.75A1.5 1.5 0 002.25 4.5v15A1.5 1.5 0 003.75 21z" />
                             </svg>
                           </span>
                         )}
-                        <span className="font-medium text-slate-900">{t.buku?.judul ?? "-"}</span>
+                        <span className="font-medium text-violet-950">{t.buku?.judul ?? "-"}</span>
                       </div>
                     </td>
-                    <td className="py-3 pr-3 text-slate-600">{formatTanggal(t.tanggal_pinjam)}</td>
-                    <td className="py-3 pr-3 text-slate-600">{formatTanggal(t.tanggal_jatuh_tempo)}</td>
-                    <td className="py-3 pr-3 text-slate-600">{formatTanggal(t.tanggal_kembali)}</td>
+                    <td className="py-3 pr-3 text-violet-700">{formatTanggal(t.tanggal_pinjam)}</td>
+                    <td className="py-3 pr-3 text-violet-700">{formatTanggal(t.tanggal_jatuh_tempo)}</td>
+                    <td className="py-3 pr-3 text-violet-700">{formatTanggal(t.tanggal_kembali)}</td>
                     <td className="py-3 pr-3">
                       <Badge tone={statusTone[t.status]}>{statusLabel[t.status]}</Badge>
                     </td>
-                    <td className="py-3 pr-3 text-slate-600">
+                    <td className="py-3 pr-3 text-violet-700">
                       {dendaSisa(t) > 0 ? formatRupiah(dendaSisa(t)) : "-"}
                     </td>
                     <td className="py-3 text-right">

@@ -33,15 +33,15 @@ export function LiveClock() {
   }, []);
 
   return (
-    <div className="inline-flex shrink-0 items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-2.5 shadow-sm">
+    <div className="clay inline-flex shrink-0 items-center gap-3 rounded-2xl px-4 py-2.5">
       <span className="relative flex h-2.5 w-2.5" aria-hidden>
-        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-indigo-500" />
+        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-violet-500" />
       </span>
       <div className="leading-tight">
-        <p className="font-display text-lg font-semibold tabular-nums tracking-tight text-slate-900">
+        <p className="font-display text-lg font-semibold tabular-nums tracking-tight text-violet-950">
           {formatWaktu(now)}
         </p>
-        <p className="text-xs font-medium uppercase tracking-wider text-slate-500">
+        <p className="text-xs font-medium uppercase tracking-wider text-violet-600">
           {formatTanggal(now)}
         </p>
       </div>

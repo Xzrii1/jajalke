@@ -226,8 +226,8 @@ export function ReportPanel() {
   return (
     <div className="space-y-4">
         {/* Filter */}
-        <div className="rounded-xl border border-slate-200 p-4">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-500">
+        <div className="clay rounded-2xl p-4">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-violet-600">
             Konfigurasi Laporan
           </p>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -265,23 +265,23 @@ export function ReportPanel() {
         </div>
 
         {/* Hasil & Aksi */}
-        <div className="rounded-xl border border-slate-200 p-4">
+        <div className="clay rounded-2xl p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+              <p className="text-xs font-semibold uppercase tracking-wide text-violet-600">
                 Hasil &amp; Unduhan
               </p>
               {data ? (
-                <p className="mt-1 text-sm font-semibold text-slate-800">
+                <p className="mt-1 text-sm font-semibold text-violet-900">
                   {data.total} transaksi · {reportTitleRange(data.dari, data.sampai)}
                 </p>
               ) : (
-                <p className="mt-1 text-xs text-slate-500">
+                <p className="mt-1 text-xs text-violet-600">
                   Klik{" "}
                   <button
                     type="button"
                     onClick={handleLoad}
-                    className="font-semibold text-indigo-600 hover:underline"
+                    className="font-semibold text-violet-600 hover:underline"
                   >
                     Muat Data
                   </button>{" "}
@@ -303,14 +303,14 @@ export function ReportPanel() {
           {data && (
             <div className="mt-4">
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-                <Stat label="Total Transaksi" value={String(data.total)} tone="slate" />
-                <Stat label="Dipinjam" value={String(data.totalDipinjam)} tone="indigo" />
+                <Stat label="Total Transaksi" value={String(data.total)} tone="ink" />
+                <Stat label="Dipinjam" value={String(data.totalDipinjam)} tone="violet" />
                 <Stat label="Dikembalikan" value={String(data.totalKembali)} tone="emerald" />
                 <Stat label="Total Denda" value={formatRupiah(data.totalDenda)} tone="rose" />
               </div>
 
-              <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-4">
-                <span className="mr-auto text-xs text-slate-500">
+              <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-violet-100 pt-4">
+                <span className="mr-auto text-xs text-violet-600">
                   Unduh atau cetak laporan berikut:
                 </span>
                 <Button onClick={saveExcel} disabled={loading} className="inline-flex items-center gap-1.5">
@@ -346,17 +346,17 @@ function Stat({
 }: {
   label: string;
   value: string;
-  tone: "slate" | "indigo" | "emerald" | "rose";
+  tone: "ink" | "violet" | "emerald" | "rose";
 }) {
   const tones = {
-    slate: "text-slate-800",
-    indigo: "text-indigo-600",
+    ink: "text-violet-950",
+    violet: "text-violet-600",
     emerald: "text-emerald-700",
     rose: "text-rose-700",
   }[tone];
   return (
-    <div className="rounded-lg bg-slate-50 px-3 py-2">
-      <p className="text-xs font-medium uppercase tracking-wide text-slate-500">{label}</p>
+    <div className="rounded-xl bg-violet-50 px-3 py-2">
+      <p className="text-xs font-medium uppercase tracking-wide text-violet-600">{label}</p>
       <p className={`mt-0.5 text-lg font-semibold tabular-nums tracking-tight ${tones}`}>{value}</p>
     </div>
   );

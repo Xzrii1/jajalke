@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getSession } from "@/lib/session";
-import { SchoolBackdrop } from "@/components/school-backdrop";
+import { OpenBook } from "@/components/open-book";
 
 function FeatureCard({
   icon,
@@ -17,13 +17,15 @@ function FeatureCard({
   return (
     <div
       style={{ animationDelay: delay }}
-      className="anim-rise rounded-xl border border-slate-200 bg-white p-5 text-left shadow-sm"
+      className="clay anim-rise rounded-3xl p-5 text-left"
     >
-      <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600">
+      <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-violet-100 text-violet-700">
         {icon}
       </span>
-      <h3 className="mt-3 font-display text-base font-semibold text-slate-900">{title}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-slate-600">{desc}</p>
+      <h3 className="mt-3 font-display text-base font-semibold text-violet-950">
+        {title}
+      </h3>
+      <p className="mt-1 text-sm leading-relaxed text-violet-700">{desc}</p>
     </div>
   );
 }
@@ -103,13 +105,15 @@ function ProsedurStep({
   return (
     <div
       style={{ animationDelay: delay }}
-      className="anim-rise rounded-xl border border-slate-200 bg-white p-5 text-left shadow-sm"
+      className="clay anim-rise rounded-3xl p-5 text-left"
     >
-      <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-50 font-display text-sm font-semibold text-indigo-700">
+      <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-violet-600 font-display text-sm font-semibold text-white">
         {step}
       </span>
-      <h3 className="mt-3 font-display text-base font-semibold text-slate-900">{title}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-slate-600">{desc}</p>
+      <h3 className="mt-3 font-display text-base font-semibold text-violet-950">
+        {title}
+      </h3>
+      <p className="mt-1 text-sm leading-relaxed text-violet-700">{desc}</p>
     </div>
   );
 }
@@ -121,66 +125,69 @@ export default async function Home() {
   }
 
   return (
-    <div className="relative flex flex-1 flex-col items-center justify-center overflow-hidden px-4 py-16">
-      <SchoolBackdrop />
+    <div className="relative flex flex-1 flex-col items-center overflow-hidden bg-violet-50 px-4 py-10 sm:py-16">
+      <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute -left-28 top-0 h-80 w-80 rounded-full bg-violet-200/70" />
+        <div className="absolute -right-24 top-1/3 h-96 w-96 rounded-full bg-orange-200/50" />
+        <div className="absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-violet-100" />
+      </div>
 
-      <main className="anim-rise relative mx-auto w-full max-w-3xl text-center">
-        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-slate-300">
-          Perpustakaan Sekolah
-        </p>
+      <main className="relative mx-auto grid w-full max-w-6xl items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-4">
+        <div className="anim-rise text-center lg:text-left">
+          <h1 className="text-balance font-display text-4xl font-semibold leading-tight text-violet-950 sm:text-6xl">
+            Baca lebih banyak,{" "}
+            <span className="text-violet-600">pinjam lebih mudah.</span>
+          </h1>
 
-        <h1
-          style={{ animationDelay: "90ms" }}
-          className="anim-rise mt-5 text-balance font-display text-4xl font-semibold leading-tight text-white sm:text-6xl"
-        >
-          Perpustakaan Sekolah Digital
-        </h1>
+          <p className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-violet-800 sm:text-lg lg:mx-0">
+            Kelola koleksi, anggota, dan transaksi peminjaman perpustakaan sekolah
+            dalam satu tempat yang rapi.
+          </p>
 
-        <p
-          style={{ animationDelay: "180ms" }}
-          className="anim-rise mx-auto mt-6 max-w-xl px-2 text-pretty text-base leading-relaxed text-slate-200 sm:text-lg"
-        >
-          Sistem peminjaman buku perpustakaan sekolah, kelola koleksi, anggota,
-          dan transaksi peminjaman dalam satu tempat yang rapi.
-        </p>
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
+            <Link
+              href="/login"
+              className="clay-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-orange-400 px-7 text-sm font-semibold text-violet-950 hover:bg-orange-300 sm:w-auto"
+            >
+              Masuk
+            </Link>
+            <Link
+              href="/daftar"
+              className="clay-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-white px-7 text-sm font-semibold text-violet-900 hover:bg-violet-50 sm:w-auto"
+            >
+              Daftar sebagai Siswa
+            </Link>
+          </div>
+        </div>
 
-        <div
-          style={{ animationDelay: "280ms" }}
-          className="anim-rise mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row"
-        >
-          <Link
-            href="/login"
-            className="inline-flex h-11 w-full items-center justify-center rounded-lg bg-indigo-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 sm:w-auto"
-          >
-            Masuk
-          </Link>
-          <Link
-            href="/daftar"
-            className="inline-flex h-11 w-full items-center justify-center rounded-lg border border-slate-300 bg-white px-6 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 sm:w-auto"
-          >
-            Daftar sebagai Siswa
-          </Link>
+        <div className="anim-rise" style={{ animationDelay: "220ms" }}>
+          <OpenBook />
         </div>
       </main>
 
-      {/* Kartu fitur */}
-      <section className="relative mx-auto mt-14 w-full max-w-5xl rounded-2xl bg-slate-50 px-4 py-10 sm:px-6">
+      <section className="relative mx-auto mt-14 w-full max-w-5xl">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
           {features.map((f, i) => (
-            <FeatureCard key={f.title} icon={f.icon} title={f.title} desc={f.desc} delay={`${340 + i * 90}ms`} />
+            <FeatureCard
+              key={f.title}
+              icon={f.icon}
+              title={f.title}
+              desc={f.desc}
+              delay={`${340 + i * 90}ms`}
+            />
           ))}
         </div>
       </section>
 
       <section
         style={{ animationDelay: "620ms" }}
-        className="relative mx-auto mt-8 w-full max-w-5xl rounded-2xl bg-white px-4 py-10 sm:px-6"
+        className="relative mx-auto mt-8 w-full max-w-5xl"
       >
         <div className="anim-rise text-center">
-          <h2 className="font-display text-2xl font-semibold text-slate-900 sm:text-3xl">
+          <h2 className="font-display text-2xl font-semibold text-violet-950 sm:text-3xl">
             Prosedur Peminjaman
           </h2>
-          <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-slate-600">
+          <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-violet-700">
             Alur lengkap meminjam buku di perpustakaan sekolah digital.
           </p>
         </div>
@@ -194,14 +201,36 @@ export default async function Home() {
               delay={`${680 + i * 90}ms`}
             />
           ))}
-          <div
-            style={{ animationDelay: "1120ms" }}
-            className="anim-rise flex flex-col justify-center rounded-xl border border-amber-200 bg-amber-50 p-5 text-left"
-          >
+          <div className="clay flex flex-col justify-center rounded-3xl bg-amber-50 p-5 text-left">
             <p className="text-sm leading-relaxed text-amber-900">
-              Keterlambatan pengembalian dikenakan <b className="font-semibold">denda otomatis</b> per hari sampai buku dikembalikan.
+              Keterlambatan pengembalian dikenakan{" "}
+              <b className="font-semibold">denda otomatis</b> per hari sampai
+              buku dikembalikan.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="clay relative mx-auto mt-10 w-full max-w-5xl rounded-3xl bg-violet-600 p-8 text-center">
+        <h2 className="font-display text-2xl font-semibold text-white sm:text-3xl">
+          Siap mulai membaca?
+        </h2>
+        <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-violet-100">
+          Masuk ke akunmu atau daftar sebagai siswa untuk meminjam buku pertama.
+        </p>
+        <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <Link
+            href="/login"
+            className="clay-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-orange-400 px-7 text-sm font-semibold text-violet-950 hover:bg-orange-300 sm:w-auto"
+          >
+            Masuk
+          </Link>
+          <Link
+            href="/daftar"
+            className="clay-btn inline-flex h-12 w-full items-center justify-center rounded-2xl bg-white px-7 text-sm font-semibold text-violet-900 hover:bg-violet-50 sm:w-auto"
+          >
+            Daftar Siswa
+          </Link>
         </div>
       </section>
     </div>

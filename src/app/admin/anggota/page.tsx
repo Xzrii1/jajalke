@@ -130,8 +130,8 @@ export default function AdminAnggota() {
     <div className="anim-rise space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="font-display text-2xl font-medium tracking-tight text-slate-900 sm:text-3xl">Kelola Anggota</h1>
-          <p className="mt-1 text-sm text-slate-500">{anggota.length} siswa terdaftar</p>
+          <h1 className="font-display text-2xl font-medium tracking-tight text-violet-950 sm:text-3xl">Kelola Anggota</h1>
+          <p className="mt-1 text-sm text-violet-600">{anggota.length} siswa terdaftar</p>
         </div>
         <Button onClick={openCreate}>+ Tambah Anggota</Button>
       </div>
@@ -150,7 +150,7 @@ export default function AdminAnggota() {
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
+              <tr className="border-b border-violet-100 text-xs uppercase tracking-wide text-violet-600">
                 <th className="pb-2 pr-3 font-semibold">Nama Lengkap</th>
                 <th className="pb-2 pr-3 font-semibold">Username</th>
                 <th className="pb-2 pr-3 font-semibold">NIS</th>
@@ -158,21 +158,21 @@ export default function AdminAnggota() {
                 <th className="pb-2 text-right font-semibold">Aksi</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-100">
+            <tbody className="divide-y divide-violet-100">
               {!loading &&
                 anggota.map((u) => (
-                  <tr key={u.id} className="hover:bg-slate-50">
+                  <tr key={u.id} className="hover:bg-violet-50">
                     <td className="py-3 pr-3">
                       <div className="flex items-center gap-2">
-                        <span className="font-medium text-slate-900">
+                        <span className="font-medium text-violet-950">
                           {u.nama_lengkap}
                         </span>
                         <Badge tone="siswa">siswa</Badge>
                       </div>
                     </td>
-                    <td className="py-3 pr-3 text-slate-600">{u.username}</td>
-                    <td className="py-3 pr-3 text-slate-600">{u.no_induk ?? "-"}</td>
-                    <td className="py-3 pr-3 text-slate-600">{u.kelas ?? "-"}</td>
+                    <td className="py-3 pr-3 text-violet-700">{u.username}</td>
+                    <td className="py-3 pr-3 text-violet-700">{u.no_induk ?? "-"}</td>
+                    <td className="py-3 pr-3 text-violet-700">{u.kelas ?? "-"}</td>
                     <td className="py-3 text-right">
                       <div className="inline-flex gap-1">
                         <Button

@@ -22,17 +22,17 @@ function StatCard({
 }) {
   return (
     <Link href={href}>
-      <Card className="card-lift group h-full hover:border-indigo-300">
+      <Card className="card-lift group h-full hover:border-violet-300">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <p className="text-xs font-semibold uppercase tracking-wider text-violet-600">
               {label}
             </p>
-            <p className="mt-1.5 text-3xl font-semibold tracking-tight text-slate-900">
+            <p className="mt-1.5 text-3xl font-semibold tracking-tight text-violet-950">
               {value}
             </p>
           </div>
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-500">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-violet-50 text-violet-500">
             {icon}
           </span>
         </div>
@@ -136,10 +136,10 @@ export default function AdminDashboard() {
     <div className="anim-rise space-y-6">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="font-display text-2xl font-medium tracking-tight text-slate-900 sm:text-3xl">
+          <h1 className="font-display text-2xl font-medium tracking-tight text-violet-950 sm:text-3xl">
             Dashboard Admin
           </h1>
-          <p className="mt-1 text-sm text-slate-500">
+          <p className="mt-1 text-sm text-violet-600">
             Ringkasan kondisi perpustakaan sekolah.
           </p>
         </div>
@@ -162,10 +162,10 @@ export default function AdminDashboard() {
       <Card className="card-lift">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-[260px] flex-1">
-            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-violet-600">
               Pengaturan Denda
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">
+            <p className="mt-2 text-sm leading-relaxed text-violet-700">
               Tarif denda keterlambatan pengembalian buku per hari. Berlaku untuk
               peminjaman yang disetujui setelah disimpan.
             </p>
@@ -194,7 +194,7 @@ export default function AdminDashboard() {
               </Field>
             </div>
           ) : (
-            <p className="flex items-center gap-2 rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-500">
+            <p className="flex items-center gap-2 rounded-lg bg-violet-50 px-3 py-2 text-xs text-violet-600">
               <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
               </svg>
@@ -217,15 +217,15 @@ export default function AdminDashboard() {
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
         {stats?.role === "petugas" && (
           <Card className="card-lift">
-            <h2 className="text-xs font-semibold uppercase tracking-wider text-indigo-500">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-violet-500">
               Kelola Data Buku
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">
+            <p className="mt-2 text-sm leading-relaxed text-violet-700">
               Tambah, ubah, hapus, dan cari data buku perpustakaan.
             </p>
             <Link
               href="/admin/buku"
-              className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 transition group-hover:gap-2 hover:underline"
+              className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-violet-600 transition group-hover:gap-2 hover:underline"
             >
               Buka menu
               <span aria-hidden>→</span>
@@ -236,12 +236,12 @@ export default function AdminDashboard() {
           <h2 className="text-xs font-semibold uppercase tracking-wider text-amber-700">
             Kelola Anggota
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          <p className="mt-2 text-sm leading-relaxed text-violet-700">
             Daftar akun siswa dan kelola keanggotaan perpustakaan.
           </p>
           <Link
             href="/admin/anggota"
-            className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 hover:underline"
+            className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-violet-600 hover:underline"
           >
             Buka menu
             <span aria-hidden>→</span>
@@ -251,12 +251,12 @@ export default function AdminDashboard() {
           <h2 className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
             Transaksi
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          <p className="mt-2 text-sm leading-relaxed text-violet-700">
             Pantau dan kelola seluruh peminjaman &amp; pengembalian buku.
           </p>
           <Link
             href="/admin/transaksi"
-            className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 hover:underline"
+            className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-violet-600 hover:underline"
           >
             Buka menu
             <span aria-hidden>→</span>

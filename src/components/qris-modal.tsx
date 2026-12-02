@@ -37,28 +37,28 @@ export function QrisModal({
     <Modal open={open} onClose={onClose} title="Bayar Denda (QRIS Demo)">
       {denda && (
         <div className="space-y-4">
-          <div className="rounded-lg bg-slate-50 p-3 text-sm">
+          <div className="rounded-lg bg-violet-50 p-3 text-sm">
             <div className="flex justify-between">
-              <span className="text-slate-500">Buku</span>
-              <span className="font-semibold text-slate-800">{denda.buku}</span>
+              <span className="text-violet-600">Buku</span>
+              <span className="font-semibold text-violet-900">{denda.buku}</span>
             </div>
             <div className="mt-1.5 flex justify-between">
-              <span className="text-slate-500">Kembali</span>
-              <span className="text-slate-700">{formatTanggal(denda.tanggal_kembali)}</span>
+              <span className="text-violet-600">Kembali</span>
+              <span className="text-violet-800">{formatTanggal(denda.tanggal_kembali)}</span>
             </div>
             <div className="mt-1.5 flex justify-between">
-              <span className="text-slate-500">Keterlambatan</span>
-              <span className="text-slate-700">{denda.hariTelat} hari</span>
+              <span className="text-violet-600">Keterlambatan</span>
+              <span className="text-violet-800">{denda.hariTelat} hari</span>
             </div>
-            <div className="mt-2 flex justify-between border-t border-slate-200 pt-2">
-              <span className="font-medium text-slate-700">Total Bayar</span>
+            <div className="mt-2 flex justify-between border-t border-violet-100 pt-2">
+              <span className="font-medium text-violet-800">Total Bayar</span>
               <span className="text-lg font-semibold text-rose-700">
                 {formatRupiah(denda.sisa)}
               </span>
             </div>
           </div>
 
-          <div className="flex flex-col items-center rounded-xl border-2 border-dashed border-slate-300 p-5">
+          <div className="flex flex-col items-center rounded-xl border-2 border-dashed border-violet-200 p-5">
             <svg className="h-36 w-36 rounded-lg bg-white" viewBox="0 0 120 120" shapeRendering="crispEdges">
               <rect width="120" height="120" fill="#fff" />
               <g fill="#111827">
@@ -103,10 +103,10 @@ export function QrisModal({
                 <rect x="58" y="100" width="6" height="6" />
               </g>
             </svg>
-            <p className="mt-3 text-sm font-medium text-slate-700">
+            <p className="mt-3 text-sm font-medium text-violet-800">
               Scan untuk membayar (demo)
             </p>
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1 text-xs text-violet-600">
               Ini QRIS fiktif untuk keperluan demo, tidak ada pembayaran nyata.
             </p>
           </div>

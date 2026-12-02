@@ -59,14 +59,14 @@ function LockIcon({ className }: { className?: string }) {
 }
 
 function inputBox(hasIcon: boolean) {
-  return `w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900
-    placeholder:text-slate-500 transition
-    focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500
+  return `w-full rounded-xl border-2 border-violet-100 bg-white px-3.5 py-2.5 text-sm text-violet-950
+    shadow-[inset_0_2px_4px_rgba(76,29,149,0.06)] placeholder:text-violet-600 transition
+    focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-violet-400
     ${hasIcon ? "pl-10" : ""}`;
 }
 
 const fieldLabel =
-  "mb-1.5 block text-[13px] font-semibold text-slate-700";
+  "mb-1.5 block text-[13px] font-semibold text-violet-800";
 
 const roleIndex: Record<string, number> = { siswa: 0, petugas: 1, admin: 2 };
 
@@ -112,12 +112,12 @@ export function LoginForm({
       <div
         role="tablist"
         aria-label="Pilih peran"
-        className="relative mb-6 grid grid-cols-3 gap-1.5 rounded-lg bg-slate-100 p-1.5"
+        className="relative mb-6 grid grid-cols-3 gap-1.5 rounded-2xl bg-violet-100 p-1.5"
       >
         <span
           aria-hidden
           style={{ transform: `translateX(${activeIndex * 100}%)` }}
-          className="pointer-events-none absolute inset-y-1.5 left-1.5 w-[calc((100%-0.75rem)/3)] rounded-md bg-indigo-600 transition-transform duration-200 ease-out"
+          className="pointer-events-none absolute inset-y-1.5 left-1.5 w-[calc((100%-0.75rem)/3)] rounded-xl bg-violet-600 shadow-[inset_0_2px_0_rgba(255,255,255,0.2),inset_0_-3px_0_rgba(76,29,149,0.25)] transition-transform duration-200 ease-out"
         />
         {toggleOpts.map(({ value, label, Icon }) => {
           const active = role === value;
@@ -128,8 +128,8 @@ export function LoginForm({
               role="tab"
               aria-selected={active}
               onClick={() => setRole(value)}
-              className={`relative z-10 inline-flex items-center justify-center gap-1.5 rounded-md px-2 py-2.5 text-sm font-semibold transition-colors ${
-                active ? "text-white" : "text-slate-500 hover:text-slate-800"
+              className={`relative z-10 inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2 text-sm font-semibold transition-colors ${
+                active ? "text-white" : "text-violet-700 hover:text-violet-950"
               }`}
             >
               <Icon className="h-4 w-4" />
@@ -148,7 +148,7 @@ export function LoginForm({
             Username
           </label>
           <div className="relative">
-            <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" />
+            <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-violet-600" />
             <input
               id="username"
               name="username"
@@ -165,7 +165,7 @@ export function LoginForm({
             Password
           </label>
           <div className="relative">
-            <LockIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" />
+            <LockIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-violet-600" />
             <input
               id="password"
               name="password"
@@ -179,7 +179,7 @@ export function LoginForm({
               type="button"
               onClick={() => setShowPass((s) => !s)}
               aria-label={showPass ? "Sembunyikan password" : "Tampilkan password"}
-              className="absolute right-2 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-md text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-700"
+              className="absolute right-2 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-md text-violet-600 transition-colors hover:bg-violet-100 hover:text-violet-800"
             >
               {showPass ? (
                 <EyeOffIcon className="h-5 w-5" />
@@ -193,7 +193,7 @@ export function LoginForm({
         <button
           type="submit"
           disabled={pending}
-          className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-60"
+          className="clay-btn mt-2 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-violet-600 px-4 text-sm font-semibold text-white hover:bg-violet-700 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {pending ? (
             <>
@@ -209,17 +209,17 @@ export function LoginForm({
         </button>
       </form>
 
-      <div className="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
-        <span className="h-px flex-1 bg-slate-200" />
+      <div className="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-violet-600">
+        <span className="h-px flex-1 bg-violet-200" />
         Akun anggota
-        <span className="h-px flex-1 bg-slate-200" />
+        <span className="h-px flex-1 bg-violet-200" />
       </div>
 
-      <p className="mt-4 text-center text-sm text-slate-500">
+      <p className="mt-4 text-center text-sm text-violet-600">
         Belum punya akun?{" "}
         <Link
           href="/daftar"
-          className="font-semibold text-indigo-600 underline-offset-4 transition hover:underline"
+          className="font-semibold text-violet-700 underline-offset-4 transition hover:text-violet-900 hover:underline"
         >
           Daftar sebagai siswa
         </Link>

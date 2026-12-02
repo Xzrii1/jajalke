@@ -39,9 +39,9 @@ function LockIcon({ className }: { className?: string }) {
   );
 }
 
-const fieldLabel = "mb-1.5 block text-[13px] font-semibold text-slate-700";
+const fieldLabel = "mb-1.5 block text-[13px] font-semibold text-violet-800";
 const inputBox =
-  "w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-500 transition focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500";
+  "w-full rounded-xl border-2 border-violet-100 bg-white px-3.5 py-2.5 text-sm text-violet-950 shadow-[inset_0_2px_4px_rgba(76,29,149,0.06)] placeholder:text-violet-600 transition focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-violet-400";
 
 function IconInput({
   label,
@@ -59,7 +59,7 @@ function IconInput({
         {label}
       </label>
       <div className="relative">
-        <Icon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" />
+        <Icon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-violet-600" />
         <input {...props} id={htmlFor} className={`${inputBox} pl-10`} />
       </div>
     </div>
@@ -107,7 +107,7 @@ export function DaftarForm() {
         <button
           type="submit"
           disabled={pending}
-          className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-60"
+          className="clay-btn mt-2 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-violet-600 px-4 text-sm font-semibold text-white hover:bg-violet-700 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {pending ? (
             <>
@@ -123,17 +123,17 @@ export function DaftarForm() {
         </button>
       </form>
 
-      <div className="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
-        <span className="h-px flex-1 bg-slate-200" />
+      <div className="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-violet-600">
+        <span className="h-px flex-1 bg-violet-200" />
         Gratis untuk siswa
-        <span className="h-px flex-1 bg-slate-200" />
+        <span className="h-px flex-1 bg-violet-200" />
       </div>
 
-      <p className="mt-4 text-center text-sm text-slate-500">
+      <p className="mt-4 text-center text-sm text-violet-600">
         Sudah punya akun?{" "}
         <Link
           href="/login"
-          className="font-semibold text-indigo-600 underline-offset-4 transition hover:text-indigo-700 hover:underline"
+          className="font-semibold text-violet-600 underline-offset-4 transition hover:text-violet-700 hover:underline"
         >
           Masuk di sini
         </Link>
