@@ -132,11 +132,18 @@ summary {
     opacity: 0;
     transform: translateZ(var(--flip-z, 10px)) rotateY(-14deg);
   }
-  10% {
+  2% {
+    opacity: 0;
+  }
+  4% {
     opacity: 1;
   }
-  72% {
+  17% {
     opacity: 1;
+  }
+  20% {
+    opacity: 0;
+    transform: translateZ(var(--flip-z, 10px)) rotateY(-172deg);
   }
   100% {
     opacity: 0;
@@ -285,7 +292,7 @@ summary {
     transform-style: preserve-3d;
     pointer-events: none;
     opacity: 0;
-    animation: pageFlip 1.15s cubic-bezier(0.45, 0.05, 0.35, 1) both;
+    animation: pageFlip 6s cubic-bezier(0.45, 0.05, 0.35, 1) infinite;
   }
 
   .book-flip::after {
