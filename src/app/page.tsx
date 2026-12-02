@@ -61,17 +61,6 @@ const features = [
   },
 ];
 
-const marqueeItems = [
-  "Peminjaman Digital",
-  "Denda Otomatis",
-  "Katalog Online",
-  "Laporan Excel / PDF",
-  "Dashboard Admin",
-  "Riwayat Transaksi",
-  "Koleksi Sekolah",
-  "Grafik & Statistik",
-];
-
 const prosedur = [
   {
     step: "01",
@@ -177,9 +166,9 @@ export default async function Home() {
       {/* Kartu fitur */}
       <section className="relative mx-auto mt-14 w-full max-w-5xl rounded-2xl bg-slate-50 px-4 py-10 sm:px-6">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {features.map((f, i) => (
-          <FeatureCard key={f.title} icon={f.icon} title={f.title} desc={f.desc} delay={`${340 + i * 90}ms`} />
-        ))}
+          {features.map((f, i) => (
+            <FeatureCard key={f.title} icon={f.icon} title={f.title} desc={f.desc} delay={`${340 + i * 90}ms`} />
+          ))}
         </div>
       </section>
 
@@ -215,13 +204,6 @@ export default async function Home() {
           </div>
         </div>
       </section>
-
-      <div
-        style={{ animationDelay: "700ms" }}
-        className="anim-fade relative mx-auto mt-8 w-full max-w-5xl rounded-xl border border-slate-200 bg-white px-4 py-3"
-      >
-        <p className="text-center text-sm text-slate-600">{marqueeItems.join(" · ")}</p>
-      </div>
     </div>
   );
 }

@@ -32,7 +32,7 @@ function StatCard({
               {value}
             </p>
           </div>
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-500 transition-transform duration-300 group-hover:scale-110">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-500">
             {icon}
           </span>
         </div>

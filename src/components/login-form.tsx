@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useActionState, useState } from "react";
 import { login } from "@/app/actions/auth";
 import { Alert } from "@/components/ui";
-import { loginThemes, type LoginTheme } from "@/lib/login-theme";
 
 function UserIcon({ className }: { className?: string }) {
   return (
@@ -59,10 +58,10 @@ function LockIcon({ className }: { className?: string }) {
   );
 }
 
-function inputBox(hasIcon: boolean, focus: string) {
-  return `w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900
-    placeholder:text-slate-400 shadow-sm transition
-    focus:outline-none focus:ring-2 ${focus}
+function inputBox(hasIcon: boolean) {
+  return `w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900
+    placeholder:text-slate-400 transition
+    focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500
     ${hasIcon ? "pl-10" : ""}`;
 }
 
@@ -76,13 +75,11 @@ export function LoginForm({
   next,
   role,
   setRole,
-  theme = loginThemes["siswa"],
 }: {
   registered?: string;
   next?: string;
   role: "siswa" | "petugas" | "admin";
   setRole: (r: "siswa" | "petugas" | "admin") => void;
-  theme?: LoginTheme;
 }) {
   const [state, formAction, pending] = useActionState(login, null);
   const [showPass, setShowPass] = useState(false);
@@ -115,12 +112,12 @@ export function LoginForm({
       <div
         role="tablist"
         aria-label="Pilih peran"
-        className="relative mb-6 grid grid-cols-3 gap-1.5 rounded-2xl bg-slate-100 p-1.5 shadow-inner"
+        className="relative mb-6 grid grid-cols-3 gap-1.5 rounded-lg bg-slate-100 p-1.5"
       >
         <span
           aria-hidden
           style={{ transform: `translateX(${activeIndex * 100}%)` }}
-          className={`pointer-events-none absolute inset-y-1.5 left-1.5 w-[calc((100%-0.75rem)/3)] rounded-xl bg-gradient-to-r ${theme.activePill} shadow-md transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]`}
+          className="pointer-events-none absolute inset-y-1.5 left-1.5 w-[calc((100%-0.75rem)/3)] rounded-md bg-indigo-600 transition-transform duration-200 ease-out"
         />
         {toggleOpts.map(({ value, label, Icon }) => {
           const active = role === value;
@@ -131,7 +128,7 @@ export function LoginForm({
               role="tab"
               aria-selected={active}
               onClick={() => setRole(value)}
-              className={`relative z-10 inline-flex items-center justify-center gap-1.5 rounded-xl px-2 py-2.5 text-sm font-semibold transition-colors duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+              className={`relative z-10 inline-flex items-center justify-center gap-1.5 rounded-md px-2 py-2.5 text-sm font-semibold transition-colors ${
                 active ? "text-white" : "text-slate-500 hover:text-slate-800"
               }`}
             >
@@ -158,7 +155,7 @@ export function LoginForm({
               placeholder={`Contoh: ${role === "admin" ? "admin" : "budi2007"}`}
               autoComplete="username"
               required
-              className={inputBox(true, theme.inputFocus)}
+              className={inputBox(true)}
             />
           </div>
         </div>
@@ -176,7 +173,7 @@ export function LoginForm({
               placeholder="••••••••"
               autoComplete="current-password"
               required
-              className={`${inputBox(true, theme.inputFocus)} pr-11`}
+              className={`${inputBox(true)} pr-11`}
             />
             <button
               type="button"
@@ -196,12 +193,8 @@ export function LoginForm({
         <button
           type="submit"
           disabled={pending}
-          className={`group relative mt-2 inline-flex w-full items-center justify-center gap-2 overflow-hidden rounded-xl bg-gradient-to-r ${theme.submit} px-4 py-3 text-sm font-semibold text-white shadow-lg ${theme.submitShadow} transition-all duration-300 hover:shadow-xl ${theme.submitHoverShadow} hover:brightness-110 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60`}
+          className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-60"
         >
-          <span
-            aria-hidden
-            className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full"
-          />
           {pending ? (
             <>
               <svg className="h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none">
@@ -226,7 +219,7 @@ export function LoginForm({
         Belum punya akun?{" "}
         <Link
           href="/daftar"
-          className={`font-semibold ${theme.link} underline-offset-4 transition hover:underline`}
+          className="font-semibold text-indigo-600 underline-offset-4 transition hover:underline"
         >
           Daftar sebagai siswa
         </Link>

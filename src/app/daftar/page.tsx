@@ -11,7 +11,6 @@ export default function DaftarPage() {
           Akun admin dibuat terpisah oleh pengelola.
         </>
       }
-      badge="Registrasi Siswa"
       footerHref="/login"
       footerLabel="Sudah punya akun? Masuk di sini"
     >

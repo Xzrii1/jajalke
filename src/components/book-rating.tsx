@@ -168,7 +168,7 @@ export function BookRating({
                 type="button"
                 onClick={() => setStars(i)}
                 aria-label={`${i} bintang`}
-                className="transition-transform hover:scale-110"
+                className="transition-colors hover:text-amber-600"
               >
                 <svg
                   className={`h-8 w-8 ${

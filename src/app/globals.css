@@ -74,9 +74,7 @@ body {
 .anim-rise.d-3 { animation-delay: 0.24s; }
 .anim-rise.d-4 { animation-delay: 0.32s; }
 
-/* ---------------------------------------------------------------------------
-   Animasi tambahan khusus beranda (homepage) yang lebih hidup
---------------------------------------------------------------------------- */
+
 @keyframes tabPop {
   0% { transform: scale(0.98); opacity: 0.7; }
   100% { transform: scale(1); opacity: 1; }
@@ -90,7 +88,7 @@ body {
   .anim-rise,
   .anim-fade,
   .anim-chart,
-    .anim-tab-pop {
+  .anim-tab-pop {
     animation: none !important;
   }
 }
@@ -98,23 +96,12 @@ body {
 /* ---------------------------------------------------------------------------
    Panel permukaan
 --------------------------------------------------------------------------- */
-.glass-panel {
-  background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(226, 232, 240, 1);
+.panel {
+  background: #fff;
+  border: 1px solid var(--color-slate-200);
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
-.glass-chip {
-  background: rgba(255, 255, 255, 0.96);
-  border: 1px solid rgba(226, 232, 240, 1);
-}
-
-/* Interaksi kartu */
 .card-lift {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card-lift:hover {
-  border-color: rgba(148, 163, 184, 0.8);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
 }

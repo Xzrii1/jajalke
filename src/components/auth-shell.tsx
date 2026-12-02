@@ -3,49 +3,37 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { SchoolBackdrop } from "./school-backdrop";
-import { TiltCard } from "./tilt-card";
-import { loginThemes, type LoginTheme } from "@/lib/login-theme";
 
 export function AuthShell({
   title,
   subtitle,
-  badge,
   children,
   footerHref,
   footerLabel,
-  theme = loginThemes["siswa"],
 }: {
   title: string;
   subtitle: ReactNode;
-  badge?: string;
   children: ReactNode;
   footerHref: string;
   footerLabel: ReactNode;
-  theme?: LoginTheme;
 }) {
   return (
-    <div className="relative flex flex-1 items-center justify-center overflow-hidden px-4 py-12">
+    <div className="relative flex flex-1 items-center justify-center px-4 py-12">
       <SchoolBackdrop />
-
-
 
       <div className="anim-rise relative w-full max-w-md">
         <div className="mb-7 text-center">
           <span
             style={{ animationDelay: "70ms" }}
-            className="anim-rise relative mx-auto flex h-20 w-20 items-center justify-center rounded-3xl bg-white/90 p-1.5 shadow-xl ring-1 ring-white/70 backdrop-blur"
+            className="anim-rise mx-auto flex h-16 w-16 items-center justify-center rounded-xl bg-white p-1.5 shadow-sm ring-1 ring-slate-200"
           >
-            <span
-              aria-hidden
-              className={`absolute -inset-1 -z-10 rounded-3xl bg-gradient-to-br ${theme.logo} blur-md transition-[background-image] duration-500 ease-out`}
-            />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-<img
+            <img
               src="/icon.png"
-              alt="Logo perpustakana"
+              alt="Logo perpustakaan"
               width="32"
               height="32"
-              className="h-full w-full rounded-2xl object-cover"
+              className="h-full w-full rounded-lg object-cover"
             />
           </span>
 
@@ -57,21 +45,18 @@ export function AuthShell({
           </h1>
           <p
             style={{ animationDelay: "210ms" }}
-            className={`anim-rise mx-auto mt-2 max-w-sm text-sm leading-relaxed ${theme.subtitle} transition-colors duration-500 ease-out`}
+            className="anim-rise mx-auto mt-2 max-w-sm text-sm leading-relaxed text-slate-300"
           >
             {subtitle}
           </p>
         </div>
 
-        <TiltCard className="will-change-transform">
-          <div
-            style={{ animationDelay: "280ms" }}
-            className="anim-rise glass-panel relative overflow-hidden rounded-3xl p-6 sm:p-8"
-          >
-
-            {children}
-          </div>
-        </TiltCard>
+        <div
+          style={{ animationDelay: "280ms" }}
+          className="anim-rise panel relative rounded-2xl p-6 sm:p-8"
+        >
+          {children}
+        </div>
 
         <p
           style={{ animationDelay: "350ms" }}

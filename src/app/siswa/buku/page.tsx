@@ -166,7 +166,7 @@ export default function SiswaBuku() {
                       className="h-32 w-24 rounded-xl border border-slate-200 object-cover shadow-sm"
                     />
                   ) : (
-                    <span className="flex h-32 w-24 flex-col items-center justify-center gap-1.5 rounded-xl bg-gradient-to-br from-slate-100 to-slate-200 text-slate-400">
+                    <span className="flex h-32 w-24 flex-col items-center justify-center gap-1.5 rounded-xl bg-slate-100 text-slate-400">
                       <svg className="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5A1.5 1.5 0 0021.75 19.5V4.5A1.5 1.5 0 0020.25 3H3.75A1.5 1.5 0 002.25 4.5v15A1.5 1.5 0 003.75 21z" />
                       </svg>
