@@ -121,7 +121,7 @@ export default function SiswaTransaksi() {
                       <div className="flex items-center gap-3">
                         {t.buku?.cover_url ? (
                           // eslint-disable-next-line @next/next/no-img-element
-                          <img
+                          <img width="40" height="56"
                             src={t.buku.cover_url}
                             alt={t.buku?.judul ?? "Sampul"}
                             className="h-14 w-10 shrink-0 rounded-md border border-slate-200 object-cover shadow-sm"

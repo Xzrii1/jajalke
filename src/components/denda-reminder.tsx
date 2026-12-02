@@ -68,7 +68,7 @@ export function DendaReminder() {
                   <div className="shrink-0">
                     {d.cover_url ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img
+                      <img width="32" height="44"
                         src={d.cover_url}
                         alt={d.buku}
                         className="h-11 w-8 rounded border border-slate-200 object-cover shadow-sm"

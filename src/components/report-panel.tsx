@@ -29,7 +29,7 @@ const STATUS_LABELS: Record<string, string> = {
 };
 
 function reportTitleRange(dari?: string, sampai?: string) {
-  if (dari && sampai) return `${formatTanggal(dari)} — ${formatTanggal(sampai)}`;
+  if (dari && sampai) return `${formatTanggal(dari)} - ${formatTanggal(sampai)}`;
   if (dari) return `Sejak ${formatTanggal(dari)}`;
   if (sampai) return `Sampai ${formatTanggal(sampai)}`;
   return "Semua Periode";

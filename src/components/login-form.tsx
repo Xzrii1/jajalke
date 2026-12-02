@@ -111,7 +111,7 @@ export function LoginForm({
         </div>
       )}
 
-      {/* Toggle role — active capsule pill slides smoothly between tabs */}
+      {/* Toggle role: active capsule pill slides smoothly between tabs */}
       <div
         role="tablist"
         aria-label="Pilih peran"

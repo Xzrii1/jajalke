@@ -156,7 +156,7 @@ export default function SiswaProfil() {
                   <div className="shrink-0">
                     {d.cover_url ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img
+                      <img width="36" height="48"
                         src={d.cover_url}
                         alt={d.buku}
                         className="h-12 w-9 rounded-md border border-slate-200 object-cover shadow-sm"
@@ -217,7 +217,7 @@ export default function SiswaProfil() {
                     <div className="flex items-center gap-3">
                       {t.buku?.cover_url ? (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img
+                        <img width="36" height="48"
                           src={t.buku.cover_url}
                           alt={t.buku?.judul ?? "Sampul"}
                           className="h-12 w-9 shrink-0 rounded-md border border-slate-200 object-cover shadow-sm"

@@ -160,7 +160,7 @@ export default function SiswaBuku() {
                 <div className="shrink-0">
                   {b.cover_url ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img
+                    <img width="96" height="128"
                       src={b.cover_url}
                       alt={b.judul}
                       className="h-32 w-24 rounded-xl border border-slate-200 object-cover shadow-sm"

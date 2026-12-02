@@ -241,7 +241,7 @@ export default function AdminBuku() {
                     <td className="py-3 pr-3">
                       {b.cover_url ? (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img
+                        <img width="40" height="56"
                           src={b.cover_url}
                           alt={b.judul}
                           className="h-14 w-10 rounded object-cover shadow-sm"
@@ -409,7 +409,7 @@ export default function AdminBuku() {
             {form.cover_url && (
               <div className="mt-2 flex items-center gap-3 rounded-lg bg-slate-50 p-2">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+                <img width="64" height="64"
                   src={form.cover_url}
                   alt="Pratinjau sampul"
                   className="h-20 w-14 rounded object-cover shadow-sm"

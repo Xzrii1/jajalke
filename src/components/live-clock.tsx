@@ -35,7 +35,6 @@ export function LiveClock() {
   return (
     <div className="inline-flex shrink-0 items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-2.5 shadow-sm">
       <span className="relative flex h-2.5 w-2.5" aria-hidden>
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-indigo-400 opacity-75 motion-reduce:hidden" />
         <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-indigo-500" />
       </span>
       <div className="leading-tight">
