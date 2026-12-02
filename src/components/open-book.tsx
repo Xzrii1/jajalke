@@ -28,6 +28,9 @@ export function OpenBook() {
           </div>
         </div>
 
+        <div className="book-flip book-flip--1" />
+        <div className="book-flip book-flip--2" />
+        <div className="book-flip book-flip--3" />
         <div className="book-spine" />
         <div className="bookmark" />
       </div>
