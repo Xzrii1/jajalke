@@ -120,15 +120,14 @@ body {
   100% { background-position: 200% 50%; }
 }
 .anim-gradient-text {
-  background-size: 200% auto;
-  animation: gradientMove 6s linear;
+  background-size: 100% auto;
 }
 
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
-.anim-marquee { animation: marquee 32s linear; }
+.anim-marquee { animation: none; }
 
 @keyframes bob {
   0%, 100% { transform: translateY(0) rotate(0deg); }
