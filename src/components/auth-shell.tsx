@@ -27,12 +27,7 @@ export function AuthShell({
     <div className="relative flex flex-1 items-center justify-center overflow-hidden px-4 py-12">
       <SchoolBackdrop />
 
-      {/* Dekorasi glow lembut di belakang kartu */}
-      <div aria-hidden className="pointer-events-none fixed inset-0 -z-[5]">
-        <div className={`absolute -left-24 top-8 h-72 w-72 rounded-full ${theme.glowA} blur-3xl transition-[background-color] duration-500 ease-out`} />
-        <div className={`absolute -right-16 top-1/3 h-80 w-80 rounded-full ${theme.glowB} blur-3xl transition-[background-color] duration-500 ease-out`} />
-        <div className={`absolute bottom-0 left-1/3 h-72 w-72 rounded-full ${theme.glowC} blur-3xl transition-[background-color] duration-500 ease-out`} />
-      </div>
+
 
       <div className="anim-rise relative w-full max-w-md">
         <div className="mb-7 text-center">
@@ -56,7 +51,7 @@ export function AuthShell({
 
           <h1
             style={{ animationDelay: "140ms" }}
-            className="anim-rise mt-3 text-balance font-display text-3xl font-medium tracking-tight text-white sm:text-4xl"
+            className="anim-rise mt-4 text-balance font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl"
           >
             {title}
           </h1>
@@ -73,21 +68,18 @@ export function AuthShell({
             style={{ animationDelay: "280ms" }}
             className="anim-rise glass-panel relative overflow-hidden rounded-3xl p-6 sm:p-8"
           >
-            <div
-              aria-hidden
-              className={`absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r ${theme.accent} transition-[background-image] duration-500 ease-out`}
-            />
+
             {children}
           </div>
         </TiltCard>
 
         <p
           style={{ animationDelay: "350ms" }}
-          className="anim-rise mt-6 text-center text-sm text-indigo-100/75"
+          className="anim-rise mt-6 text-center text-sm text-slate-300"
         >
           <Link
             href={footerHref}
-            className="font-semibold text-white underline decoration-indigo-300/60 underline-offset-4 transition hover:decoration-white"
+            className="font-semibold text-white underline decoration-slate-400 underline-offset-4 transition hover:decoration-white"
           >
             {footerLabel}
           </Link>

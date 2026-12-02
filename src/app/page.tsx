@@ -17,13 +17,13 @@ function FeatureCard({
   return (
     <div
       style={{ animationDelay: delay }}
-      className="anim-rise card-lift group rounded-2xl border border-white/12 bg-white/8 p-5 text-left backdrop-blur-md"
+      className="anim-rise rounded-xl border border-slate-200 bg-white p-5 text-left shadow-sm"
     >
-      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500/90 to-violet-600/90 text-white shadow-lg shadow-indigo-600/30 transition-transform duration-300 group-hover:scale-110">
+      <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600">
         {icon}
       </span>
-      <h3 className="mt-3 font-display text-base font-medium text-white">{title}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-indigo-100/80">{desc}</p>
+      <h3 className="mt-3 font-display text-base font-semibold text-slate-900">{title}</h3>
+      <p className="mt-1 text-sm leading-relaxed text-slate-600">{desc}</p>
     </div>
   );
 }
@@ -114,13 +114,13 @@ function ProsedurStep({
   return (
     <div
       style={{ animationDelay: delay }}
-      className="anim-rise card-lift group rounded-2xl border border-white/12 bg-white/8 p-5 text-left backdrop-blur-md"
+      className="anim-rise rounded-xl border border-slate-200 bg-white p-5 text-left shadow-sm"
     >
-      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-indigo-500/90 to-violet-600/90 font-display text-sm font-semibold text-white shadow-lg shadow-indigo-600/30 transition-transform duration-300 group-hover:scale-110">
+      <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-50 font-display text-sm font-semibold text-indigo-700">
         {step}
       </span>
-      <h3 className="mt-3 font-display text-base font-medium text-white">{title}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-indigo-100/80">{desc}</p>
+      <h3 className="mt-3 font-display text-base font-semibold text-slate-900">{title}</h3>
+      <p className="mt-1 text-sm leading-relaxed text-slate-600">{desc}</p>
     </div>
   );
 }
@@ -135,34 +135,21 @@ export default async function Home() {
     <div className="relative flex flex-1 flex-col items-center justify-center overflow-hidden px-4 py-16">
       <SchoolBackdrop />
 
-      {/* Orb / partikel mengambang (radial-gradient, hemat GPU) */}
-      <div aria-hidden className="pointer-events-none fixed inset-0 -z-[5] overflow-hidden">
-        <div className="anim-drift orb orb-indigo absolute -left-24 top-16 h-72 w-72" />
-        <div className="anim-drift-rev orb orb-violet absolute right-0 top-1/3 h-80 w-80" />
-        <div className="anim-drift orb orb-fuchsia absolute bottom-10 left-1/3 h-72 w-72" />
-
-      </div>
-
       <main className="anim-rise relative mx-auto w-full max-w-3xl text-center">
-        <p className="flex items-center justify-center gap-3 text-xs font-semibold uppercase tracking-[0.35em] text-indigo-100/90">
-          <span className="h-px w-8 bg-indigo-200/60" />
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-slate-300">
           Perpustakaan Sekolah
-          <span className="h-px w-8 bg-indigo-200/60" />
         </p>
 
         <h1
           style={{ animationDelay: "90ms" }}
-          className="anim-rise mt-5 text-balance font-display text-4xl font-medium leading-[1.06] text-white sm:text-6xl"
+          className="anim-rise mt-5 text-balance font-display text-4xl font-semibold leading-tight text-white sm:text-6xl"
         >
-          Perpustakaan Sekolah{" "}
-          <em className="anim-gradient-text bg-gradient-to-r from-indigo-300 via-fuchsia-300 to-indigo-300 bg-clip-text font-display italic text-transparent">
-            Digital
-          </em>
+          Perpustakaan Sekolah Digital
         </h1>
 
         <p
           style={{ animationDelay: "180ms" }}
-          className="anim-rise mx-auto mt-6 max-w-xl px-2 text-pretty text-base leading-relaxed text-indigo-100/85 sm:text-lg"
+          className="anim-rise mx-auto mt-6 max-w-xl px-2 text-pretty text-base leading-relaxed text-slate-200 sm:text-lg"
         >
           Sistem peminjaman buku perpustakaan sekolah, kelola koleksi, anggota,
           dan transaksi peminjaman dalam satu tempat yang rapi.
@@ -174,56 +161,38 @@ export default async function Home() {
         >
           <Link
             href="/login"
-            className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-white px-8 text-sm font-semibold text-slate-900 shadow-lg shadow-blue-950/40 transition hover:-translate-y-0.5 hover:bg-indigo-50 active:scale-[0.98] sm:w-auto"
+            className="inline-flex h-11 w-full items-center justify-center rounded-lg bg-indigo-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 sm:w-auto"
           >
             Masuk
-            <svg
-              className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={2}
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 6l6 6-6 6" />
-            </svg>
           </Link>
           <Link
             href="/daftar"
-            className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-8 text-sm font-semibold text-white backdrop-blur-md transition hover:-translate-y-0.5 hover:bg-white/20 active:scale-[0.98] sm:w-auto"
+            className="inline-flex h-11 w-full items-center justify-center rounded-lg border border-slate-300 bg-white px-6 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 sm:w-auto"
           >
             Daftar sebagai Siswa
-            <svg
-              className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={2}
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M13 6l6 6-6 6" />
-            </svg>
           </Link>
         </div>
       </main>
 
       {/* Kartu fitur */}
-      <div className="relative mx-auto mt-14 grid w-full max-w-4xl grid-cols-1 gap-4 sm:grid-cols-3">
+      <section className="relative mx-auto mt-14 w-full max-w-5xl rounded-2xl bg-slate-50 px-4 py-10 sm:px-6">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {features.map((f, i) => (
           <FeatureCard key={f.title} icon={f.icon} title={f.title} desc={f.desc} delay={`${340 + i * 90}ms`} />
         ))}
-      </div>
+        </div>
+      </section>
 
-      {/* Prosedur pinjam */}
       <section
         style={{ animationDelay: "620ms" }}
-        className="relative mx-auto mt-16 w-full max-w-4xl"
+        className="relative mx-auto mt-8 w-full max-w-5xl rounded-2xl bg-white px-4 py-10 sm:px-6"
       >
         <div className="anim-rise text-center">
-          <h2 className="font-display text-2xl font-medium text-white sm:text-3xl">
+          <h2 className="font-display text-2xl font-semibold text-slate-900 sm:text-3xl">
             Prosedur Peminjaman
           </h2>
-          <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-indigo-100/80">
-            Alur lengkap meminjam buku di perpustakaan sekolah digital dalam
-            beberapa langkah mudah.
+          <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-slate-600">
+            Alur lengkap meminjam buku di perpustakaan sekolah digital.
           </p>
         </div>
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -238,33 +207,20 @@ export default async function Home() {
           ))}
           <div
             style={{ animationDelay: "1120ms" }}
-            className="anim-rise flex flex-col justify-center rounded-2xl border border-amber-300/30 bg-amber-400/10 p-5 text-left backdrop-blur-md"
+            className="anim-rise flex flex-col justify-center rounded-xl border border-amber-200 bg-amber-50 p-5 text-left"
           >
-            <p className="text-sm leading-relaxed text-amber-100">
-              Keterlambatan pengembalian dikenakan{" "}
-              <b className="font-semibold text-white">denda otomatis</b> per
-              hari sampai buku dikembalikan.
+            <p className="text-sm leading-relaxed text-amber-900">
+              Keterlambatan pengembalian dikenakan <b className="font-semibold">denda otomatis</b> per hari sampai buku dikembalikan.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Ribbon berjalan */}
       <div
         style={{ animationDelay: "700ms" }}
-        className="anim-fade relative mt-14 w-full max-w-4xl overflow-hidden rounded-2xl border border-white/10 bg-white/5 py-3 backdrop-blur-md"
+        className="anim-fade relative mx-auto mt-8 w-full max-w-5xl rounded-xl border border-slate-200 bg-white px-4 py-3"
       >
-        <div className="anim-marquee flex w-max gap-10 whitespace-nowrap pr-10">
-          {[...marqueeItems, ...marqueeItems].map((item, i) => (
-            <span
-              key={i}
-              className="flex items-center gap-2.5 text-sm font-medium text-indigo-100/80"
-            >
-              <span className="h-1.5 w-1.5 rounded-full bg-gradient-to-r from-indigo-400 to-fuchsia-400" />
-              {item}
-            </span>
-          ))}
-        </div>
+        <p className="text-center text-sm text-slate-600">{marqueeItems.join(" · ")}</p>
       </div>
     </div>
   );
