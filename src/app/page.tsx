@@ -140,10 +140,7 @@ export default async function Home() {
         <div className="anim-drift orb orb-indigo absolute -left-24 top-16 h-72 w-72" />
         <div className="anim-drift-rev orb orb-violet absolute right-0 top-1/3 h-80 w-80" />
         <div className="anim-drift orb orb-fuchsia absolute bottom-10 left-1/3 h-72 w-72" />
-        <span className="anim-float absolute left-[14%] top-[22%] text-3xl opacity-25">📚</span>
-        <span className="anim-float-slow absolute right-[16%] top-[30%] text-3xl opacity-25">✨</span>
-        <span className="anim-float absolute bottom-[26%] right-[24%] text-3xl opacity-20">📖</span>
-        <span className="anim-float-slow absolute bottom-[24%] left-[18%] text-3xl opacity-20">🏫</span>
+
       </div>
 
       <main className="anim-rise relative mx-auto w-full max-w-3xl text-center">
@@ -244,7 +241,7 @@ export default async function Home() {
             className="anim-rise flex flex-col justify-center rounded-2xl border border-amber-300/30 bg-amber-400/10 p-5 text-left backdrop-blur-md"
           >
             <p className="text-sm leading-relaxed text-amber-100">
-              ⚠️ Keterlambatan pengembalian dikenakan{" "}
+              Keterlambatan pengembalian dikenakan{" "}
               <b className="font-semibold text-white">denda otomatis</b> per
               hari sampai buku dikembalikan.
             </p>
