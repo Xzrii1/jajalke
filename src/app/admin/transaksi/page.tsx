@@ -281,7 +281,7 @@ export default function AdminTransaksi() {
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[860px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-400">
+              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
                 <th className="pb-2 pr-3 font-semibold">Anggota</th>
                 <th className="pb-2 pr-3 font-semibold">Buku</th>
                 <th className="pb-2 pr-3 font-semibold">Tgl Pinjam</th>
@@ -300,7 +300,7 @@ export default function AdminTransaksi() {
                       <div className="font-medium text-slate-900">
                         {t.user?.nama_lengkap ?? "-"}
                       </div>
-                      <div className="text-xs text-slate-400">{t.user?.username}</div>
+                      <div className="text-xs text-slate-500">{t.user?.username}</div>
                     </td>
                     <td className="py-3 pr-3">
                       <div className="flex items-center gap-3">
@@ -390,7 +390,7 @@ export default function AdminTransaksi() {
                         </Button>
                         <Button
                           variant="ghost"
-                          className="px-2 py-1 text-xs text-rose-600 hover:bg-rose-50"
+                          className="px-2 py-1 text-xs text-rose-700 hover:bg-rose-50"
                           onClick={() => setToDelete(t)}
                         >
                           Hapus

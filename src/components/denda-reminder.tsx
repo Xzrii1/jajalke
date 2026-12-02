@@ -46,7 +46,7 @@ export function DendaReminder() {
       <Modal open={open} onClose={() => setOpen(false)} title="">
         <div className="flex flex-col items-center pt-2 text-center">
           <div className="flex h-16 w-16 items-center justify-center rounded-full bg-rose-100">
-            <svg className="h-9 w-9 text-rose-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}>
+            <svg className="h-9 w-9 text-rose-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
             </svg>
           </div>
@@ -55,7 +55,7 @@ export function DendaReminder() {
           </h3>
           <p className="mt-1 text-sm text-slate-500">
             Terdapat {denda.length} transaksi denda dengan total{" "}
-            <b className="font-semibold text-rose-600">{formatRupiah(total)}</b>.
+            <b className="font-semibold text-rose-700">{formatRupiah(total)}</b>.
             Segera bayar agar akun tetap aktif.
           </p>
         </div>
@@ -91,7 +91,7 @@ export function DendaReminder() {
                 <button
                   type="button"
                   onClick={() => setPaying(d)}
-                  className="shrink-0 rounded-full bg-rose-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-rose-700"
+                  className="inline-flex min-h-11 shrink-0 items-center rounded-lg bg-rose-600 px-3.5 text-xs font-semibold text-white transition-colors hover:bg-rose-700"
                 >
                   Bayar {formatRupiah(d.sisa)}
                 </button>

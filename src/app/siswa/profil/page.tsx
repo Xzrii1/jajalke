@@ -81,7 +81,7 @@ export default function SiswaProfil() {
               {user.kelas ? ` · Kelas ${user.kelas}` : ""}
             </p>
             {user.no_induk && (
-              <p className="mt-1 text-xs text-slate-400">NIS {user.no_induk}</p>
+              <p className="mt-1 text-xs text-slate-500">NIS {user.no_induk}</p>
             )}
             <div className="mt-4 flex flex-wrap justify-center gap-2">
               <Badge tone="tersedia">Siswa</Badge>
@@ -91,7 +91,7 @@ export default function SiswaProfil() {
 
         <div className="grid grid-cols-2 gap-4 lg:col-span-2">
           <Card className="card-lift">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Total Pinjam
             </p>
             <p className="mt-1.5 text-3xl font-semibold tracking-tight text-slate-900">
@@ -99,7 +99,7 @@ export default function SiswaProfil() {
             </p>
           </Card>
           <Card className="card-lift">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Sedang Dipinjam
             </p>
             <p className="mt-1.5 text-3xl font-semibold tracking-tight text-indigo-600">
@@ -107,7 +107,7 @@ export default function SiswaProfil() {
             </p>
           </Card>
           <Card className="card-lift">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Terlambat
             </p>
             <p className="mt-1.5 text-3xl font-semibold tracking-tight text-slate-900">
@@ -117,12 +117,12 @@ export default function SiswaProfil() {
           <Card
             className={`card-lift ${profil.totalDendaBelumBayar > 0 ? "ring-1 ring-rose-300" : ""}`}
           >
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Denda Belum Bayar
             </p>
             <p
               className={`mt-1.5 text-xl font-semibold tracking-tight ${
-                profil.totalDendaBelumBayar > 0 ? "text-rose-600" : "text-emerald-600"
+                profil.totalDendaBelumBayar > 0 ? "text-rose-700" : "text-emerald-700"
               }`}
             >
               {formatRupiah(profil.totalDendaBelumBayar)}
@@ -133,7 +133,7 @@ export default function SiswaProfil() {
 
       <Card>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
             Denda yang belum dibayar
           </h2>
           <span className="text-sm text-slate-500">
@@ -142,7 +142,7 @@ export default function SiswaProfil() {
         </div>
 
         {profil.denda.length === 0 ? (
-          <p className="mt-4 text-sm text-emerald-600">
+          <p className="mt-4 text-sm text-emerald-700">
             Tidak ada denda menunggak. Semua bersih!
           </p>
         ) : (
@@ -179,10 +179,10 @@ export default function SiswaProfil() {
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="text-right">
-                    <p className="text-sm font-bold text-rose-600">
+                    <p className="text-sm font-bold text-rose-700">
                       {formatRupiah(d.sisa)}
                     </p>
-                    <p className="text-xs text-slate-400">
+                    <p className="text-xs text-slate-500">
                       dari {formatRupiah(d.denda)}
                     </p>
                   </div>
@@ -195,13 +195,13 @@ export default function SiswaProfil() {
       </Card>
 
       <Card>
-        <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
           Riwayat peminjaman
         </h2>
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-400">
+              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
                 <th className="pb-2 pr-3 font-semibold">Buku</th>
                 <th className="pb-2 pr-3 font-semibold">Pinjam</th>
                 <th className="pb-2 pr-3 font-semibold">Jatuh Tempo</th>

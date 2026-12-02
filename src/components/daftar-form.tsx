@@ -41,7 +41,7 @@ function LockIcon({ className }: { className?: string }) {
 
 const fieldLabel = "mb-1.5 block text-[13px] font-semibold text-slate-700";
 const inputBox =
-  "w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 transition focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500";
+  "w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-500 transition focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500";
 
 function IconInput({
   label,
@@ -59,7 +59,7 @@ function IconInput({
         {label}
       </label>
       <div className="relative">
-        <Icon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
+        <Icon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" />
         <input {...props} id={htmlFor} className={`${inputBox} pl-10`} />
       </div>
     </div>
@@ -123,7 +123,7 @@ export function DaftarForm() {
         </button>
       </form>
 
-      <div className="mt-6 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-wider text-slate-300">
+      <div className="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
         <span className="h-px flex-1 bg-slate-200" />
         Gratis untuk siswa
         <span className="h-px flex-1 bg-slate-200" />

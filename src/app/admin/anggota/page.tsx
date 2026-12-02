@@ -150,7 +150,7 @@ export default function AdminAnggota() {
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-400">
+              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
                 <th className="pb-2 pr-3 font-semibold">Nama Lengkap</th>
                 <th className="pb-2 pr-3 font-semibold">Username</th>
                 <th className="pb-2 pr-3 font-semibold">NIS</th>
@@ -184,7 +184,7 @@ export default function AdminAnggota() {
                         </Button>
                         <Button
                           variant="ghost"
-                          className="px-2 py-1 text-xs text-rose-600 hover:bg-rose-50"
+                          className="px-2 py-1 text-xs text-rose-700 hover:bg-rose-50"
                           onClick={() => setToDelete(u)}
                         >
                           Hapus

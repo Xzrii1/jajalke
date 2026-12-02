@@ -227,7 +227,7 @@ export function ReportPanel() {
     <div className="space-y-4">
         {/* Filter */}
         <div className="rounded-xl border border-slate-200 p-4">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-400">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-500">
             Konfigurasi Laporan
           </p>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -268,7 +268,7 @@ export function ReportPanel() {
         <div className="rounded-xl border border-slate-200 p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
                 Hasil &amp; Unduhan
               </p>
               {data ? (
@@ -276,7 +276,7 @@ export function ReportPanel() {
                   {data.total} transaksi · {reportTitleRange(data.dari, data.sampai)}
                 </p>
               ) : (
-                <p className="mt-1 text-xs text-slate-400">
+                <p className="mt-1 text-xs text-slate-500">
                   Klik{" "}
                   <button
                     type="button"
@@ -310,7 +310,7 @@ export function ReportPanel() {
               </div>
 
               <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-4">
-                <span className="mr-auto text-xs text-slate-400">
+                <span className="mr-auto text-xs text-slate-500">
                   Unduh atau cetak laporan berikut:
                 </span>
                 <Button onClick={saveExcel} disabled={loading} className="inline-flex items-center gap-1.5">
@@ -351,12 +351,12 @@ function Stat({
   const tones = {
     slate: "text-slate-800",
     indigo: "text-indigo-600",
-    emerald: "text-emerald-600",
-    rose: "text-rose-600",
+    emerald: "text-emerald-700",
+    rose: "text-rose-700",
   }[tone];
   return (
     <div className="rounded-lg bg-slate-50 px-3 py-2">
-      <p className="text-[11px] font-medium uppercase tracking-wide text-slate-400">{label}</p>
+      <p className="text-xs font-medium uppercase tracking-wide text-slate-500">{label}</p>
       <p className={`mt-0.5 text-lg font-semibold tabular-nums tracking-tight ${tones}`}>{value}</p>
     </div>
   );

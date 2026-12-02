@@ -25,7 +25,7 @@ function StatCard({
       <Card className="card-lift group h-full hover:border-indigo-300">
         <div className="flex items-center justify-between gap-3">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               {label}
             </p>
             <p className="mt-1.5 text-3xl font-semibold tracking-tight text-slate-900">
@@ -162,7 +162,7 @@ export default function AdminDashboard() {
       <Card className="card-lift">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-[260px] flex-1">
-            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Pengaturan Denda
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-slate-600">
@@ -233,7 +233,7 @@ export default function AdminDashboard() {
           </Card>
         )}
         <Card className="card-lift">
-          <h2 className="text-xs font-semibold uppercase tracking-wider text-amber-500">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-amber-700">
             Kelola Anggota
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-600">
@@ -248,7 +248,7 @@ export default function AdminDashboard() {
           </Link>
         </Card>
         <Card className="card-lift">
-          <h2 className="text-xs font-semibold uppercase tracking-wider text-emerald-500">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
             Transaksi
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-600">

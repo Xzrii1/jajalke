@@ -60,7 +60,7 @@ function LockIcon({ className }: { className?: string }) {
 
 function inputBox(hasIcon: boolean) {
   return `w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900
-    placeholder:text-slate-400 transition
+    placeholder:text-slate-500 transition
     focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500
     ${hasIcon ? "pl-10" : ""}`;
 }
@@ -148,7 +148,7 @@ export function LoginForm({
             Username
           </label>
           <div className="relative">
-            <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
+            <UserIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" />
             <input
               id="username"
               name="username"
@@ -165,7 +165,7 @@ export function LoginForm({
             Password
           </label>
           <div className="relative">
-            <LockIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
+            <LockIcon className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" />
             <input
               id="password"
               name="password"
@@ -179,7 +179,7 @@ export function LoginForm({
               type="button"
               onClick={() => setShowPass((s) => !s)}
               aria-label={showPass ? "Sembunyikan password" : "Tampilkan password"}
-              className="absolute right-3 top-1/2 -translate-y-1/2 rounded-md p-0.5 text-slate-400 transition hover:text-slate-700"
+              className="absolute right-2 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-md text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-700"
             >
               {showPass ? (
                 <EyeOffIcon className="h-5 w-5" />
@@ -209,7 +209,7 @@ export function LoginForm({
         </button>
       </form>
 
-      <div className="mt-6 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-wider text-slate-300">
+      <div className="mt-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-wider text-slate-500">
         <span className="h-px flex-1 bg-slate-200" />
         Akun anggota
         <span className="h-px flex-1 bg-slate-200" />

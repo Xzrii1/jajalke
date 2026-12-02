@@ -20,10 +20,17 @@ Antarmuka sederhana, bersih, dan fungsional untuk perpustakaan sekolah. Priorita
 - **Permukaan:** putih/slate tipis dengan border `slate-200`; tanpa backdrop-blur dekoratif.
 - **Gerak:** transisi singkat fungsional (150-200ms), animasi masuk sederhana opsional; hormati `prefers-reduced-motion`. Tidak ada loop dekoratif.
 
+## Interaksi
+- Semua kontrol klik memakai `cursor-pointer` (termasuk `button` yang di-reset Tailwind).
+- Target sentuh minimal 44px untuk tombol/ikon utama; kontrol padat minimal 36px.
+- Hover memakai perubahan warna/border/background, bukan scale/translate yang menggeser layout.
+- Transisi 150-300ms, `prefers-reduced-motion` menonaktifkan animasi dan transisi.
+
 ## Aksesibilitas
-- Kontras teks minimal WCAG AA.
-- Focus ring terlihat (`focus:ring-*`).
-- Kontrol punya nama aksesibel/label, target sentuh layak, gambar punya dimensi.
+- Kontras teks minimal WCAG AA (4.5:1 teks normal, 3:1 teks besar).
+- Teks muted minimal `slate-500`; teks semantik memakai shade 700 di atas putih.
+- Focus ring terlihat (`focus:ring-*`/`:focus-visible`).
+- Kontrol punya nama aksesibel/label, target sentuh layak, gambar punya dimensi dan alt yang sesuai.
 
 ## Catatan
 Arah ini adalah penyederhanaan dari UI existing; perubahan harus menjaga fungsi aplikasi.

@@ -103,7 +103,7 @@ export default function SiswaTransaksi() {
         <div className="overflow-x-auto">
           <table className="w-full min-w-[720px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-400">
+              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
                 <th className="pb-2 pr-3 font-semibold">Buku</th>
                 <th className="pb-2 pr-3 font-semibold">Tgl Pinjam</th>
                 <th className="pb-2 pr-3 font-semibold">Jatuh Tempo</th>
@@ -137,7 +137,7 @@ export default function SiswaTransaksi() {
                           {t.buku?.judul ?? "-"}
                         </div>
                       </div>
-                      <div className="mt-1 text-xs text-slate-400">{t.buku?.penulis ?? ""}</div>
+                      <div className="mt-1 text-xs text-slate-500">{t.buku?.penulis ?? ""}</div>
                     </td>
                     <td className="py-3 pr-3 text-slate-600">
                       {formatTanggal(t.tanggal_pinjam)}
@@ -153,7 +153,7 @@ export default function SiswaTransaksi() {
                     </td>
                     <td className="py-3 pr-3 text-slate-600">
                       {t.denda > 0 ? (
-                        <span className="font-medium text-rose-600">
+                        <span className="font-medium text-rose-700">
                           {formatRupiah(dendaSisa(t))}
                         </span>
                       ) : (
@@ -162,7 +162,7 @@ export default function SiswaTransaksi() {
                     </td>
                     <td className="py-3 text-right">
                       {t.status === "menunggu_kembali" ? (
-                        <span className="text-xs text-orange-600">Menunggu</span>
+                        <span className="text-xs text-orange-700">Menunggu</span>
                       ) : t.tanggal_kembali === null &&
                         (t.status === "dipinjam" || t.status === "terlambat") ? (
                         <div className="flex justify-end gap-2">
@@ -178,11 +178,11 @@ export default function SiswaTransaksi() {
                           </Button>
                         </div>
                       ) : t.status === "pending" ? (
-                        <span className="text-xs text-amber-600">Menunggu</span>
+                        <span className="text-xs text-amber-700">Menunggu</span>
                       ) : t.status === "ditolak" ? (
-                        <span className="text-xs text-slate-400">Ditolak</span>
+                        <span className="text-xs text-slate-500">Ditolak</span>
                       ) : (
-                        <span className="text-xs text-slate-400">Selesai</span>
+                        <span className="text-xs text-slate-500">Selesai</span>
                       )}
                     </td>
                   </tr>

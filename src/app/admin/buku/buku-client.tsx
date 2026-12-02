@@ -222,7 +222,7 @@ export default function AdminBuku() {
         <div className="mt-4 overflow-x-auto">
           <table className="w-full min-w-[820px] text-left text-sm">
             <thead>
-              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-400">
+              <tr className="border-b border-slate-200 text-xs uppercase tracking-wide text-slate-500">
                 <th className="pb-2 pr-3 font-semibold">Sampul</th>
                 <th className="pb-2 pr-3 font-semibold">Judul</th>
                 <th className="pb-2 pr-3 font-semibold">Penulis</th>
@@ -255,7 +255,7 @@ export default function AdminBuku() {
                     <td className="py-3 pr-3">
                       <div className="font-medium text-slate-900">{b.judul}</div>
                       {b.isbn && (
-                        <div className="text-xs text-slate-400">ISBN {b.isbn}</div>
+                        <div className="text-xs text-slate-500">ISBN {b.isbn}</div>
                       )}
                     </td>
                     <td className="py-3 pr-3 text-slate-600">{b.penulis ?? "-"}</td>
@@ -289,7 +289,7 @@ export default function AdminBuku() {
                         </Button>
                         <Button
                           variant="ghost"
-                          className="px-2 py-1 text-xs text-rose-600 hover:bg-rose-50"
+                          className="px-2 py-1 text-xs text-rose-700 hover:bg-rose-50"
                           onClick={() => setToDelete(b)}
                         >
                           Hapus
@@ -417,7 +417,7 @@ export default function AdminBuku() {
                     (e.currentTarget as HTMLImageElement).style.opacity = "0.3";
                   }}
                 />
-                <span className="text-xs text-slate-400">
+                <span className="text-xs text-slate-500">
                   Pratinjau sampul buku. Kosongkan jika belum ada.
                 </span>
               </div>

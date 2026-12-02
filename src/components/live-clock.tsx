@@ -41,7 +41,7 @@ export function LiveClock() {
         <p className="font-display text-lg font-semibold tabular-nums tracking-tight text-slate-900">
           {formatWaktu(now)}
         </p>
-        <p className="text-[11px] font-medium uppercase tracking-wider text-slate-400">
+        <p className="text-xs font-medium uppercase tracking-wider text-slate-500">
           {formatTanggal(now)}
         </p>
       </div>

@@ -130,7 +130,7 @@ export function BookRating({
                     </span>
                     <StarDisplay value={r.rating} />
                   </div>
-                  <span className="text-xs text-slate-400">
+                  <span className="text-xs text-slate-500">
                     {formatTanggal(r.created_at)}
                   </span>
                 </div>
@@ -154,11 +154,11 @@ export function BookRating({
         onClose={() => setOpen(false)}
         title={myRating ? "Edit Ulasan Buku" : "Beri Ulasan Buku"}
       >
-        <p className="text-xs text-slate-400">
+        <p className="text-xs text-slate-500">
           Hanya bisa untuk buku yang pernah kamu pinjam.
         </p>
         <div className="mt-3">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
             Rating bintang
           </p>
           <div className="mt-2 flex items-center gap-1.5">
@@ -168,7 +168,7 @@ export function BookRating({
                 type="button"
                 onClick={() => setStars(i)}
                 aria-label={`${i} bintang`}
-                className="transition-colors hover:text-amber-600"
+                className="rounded-md p-1.5 transition-colors hover:text-amber-700"
               >
                 <svg
                   className={`h-8 w-8 ${
@@ -184,7 +184,7 @@ export function BookRating({
           </div>
         </div>
         <div className="mt-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">
+          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
             Komentar (opsional)
           </p>
           <Textarea
@@ -195,7 +195,7 @@ export function BookRating({
             onChange={(e) => setKomentar(e.target.value)}
             placeholder="Tulis ulasan singkat pengalaman membacamu..."
           />
-          <p className="mt-1 text-right text-xs text-slate-400">
+          <p className="mt-1 text-right text-xs text-slate-500">
             {komentar.length}/500
           </p>
         </div>

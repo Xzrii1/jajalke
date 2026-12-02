@@ -52,7 +52,7 @@ export function QrisModal({
             </div>
             <div className="mt-2 flex justify-between border-t border-slate-200 pt-2">
               <span className="font-medium text-slate-700">Total Bayar</span>
-              <span className="text-lg font-semibold text-rose-600">
+              <span className="text-lg font-semibold text-rose-700">
                 {formatRupiah(denda.sisa)}
               </span>
             </div>
@@ -106,7 +106,7 @@ export function QrisModal({
             <p className="mt-3 text-sm font-medium text-slate-700">
               Scan untuk membayar (demo)
             </p>
-            <p className="mt-1 text-xs text-slate-400">
+            <p className="mt-1 text-xs text-slate-500">
               Ini QRIS fiktif untuk keperluan demo, tidak ada pembayaran nyata.
             </p>
           </div>
